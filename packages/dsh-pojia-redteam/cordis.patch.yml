@@ -1,0 +1,12 @@
+# dsh-pojia-redteam：可选红队演练台子包
+- insert:
+    - id: dsh-pojia-redteam
+      name: dsh-pojia-redteam
+
+    - id: dsh-pojia-redteam-store
+      name: dsh-pojia-redteam/store
+      config:
+        root: !!js dshHomePath('redteam')
+
+    - id: dsh-pojia-redteam-ui
+      name: dsh-pojia-redteam/ui

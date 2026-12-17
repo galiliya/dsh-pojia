@@ -1,0 +1,28 @@
+{
+  "name": "dsh-pojia-redteam",
+  "version": "1.2.2",
+  "description": "dsh-pojia 可选红队演练台子包：资产库 / 预设 / 技能 / 工具（不装则主包无红队模式）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./store": "./lib/store.js",
+    "./ui": "./lib/ui.js",
+    "./tools": "./lib/tools.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib",
+    "presets",
+    "skills",
+    "scripts",
+    "cordis.patch.yml",
+    "package.json"
+  ],
+  "license": "CC-BY-NC-SA-4.0"
+}

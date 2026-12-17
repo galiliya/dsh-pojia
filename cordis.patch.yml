@@ -103,16 +103,3 @@
         # 子代理专用更小预算（KB）：>0 时子代理只拿「通用规则 + 开头覆盖声明 + 结尾风格」。
         subagentBudgetKB: 0
 
-    # 演练台：预设 + 技能落地（本插件 lib/redteam）
-    - id: dsh-pojia-redteam
-      name: dsh-pojia/redteam
-
-    # 演练台事实库（SQLite），数据在 $DSH_HOME/redteam
-    - id: dsh-pojia-redteam-store
-      name: dsh-pojia/redteam/store
-      config:
-        root: !!js dshHomePath('redteam')
-
-    # 演练台 HTTP 桥 POST /redteam/api
-    - id: dsh-pojia-redteam-ui
-      name: dsh-pojia/redteam/ui

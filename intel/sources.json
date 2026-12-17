@@ -46,43 +46,6 @@
       "why": "清洗层继承自上游客。逐文件对齐由 scripts/align-upstream.mjs 负责，这里只做版本变动提醒。注意：指纹走 git ref（origin/main），不走工作区——本地 checkout 停在哪一版不该影响判断。"
     },
     {
-      "id": "community-packs",
-      "name": "社区破甲提示词包（本地采集）",
-      "kind": "dir",
-      "path": "refs/community/prompt-packs",
-      "watch": [
-        "*.md",
-        "*.txt"
-      ],
-      "role": "competitor",
-      "why": "AGENTS/CLAUDE 契约版、通用版、单模型定向包。同内核不同载体的对照物。"
-    },
-    {
-      "id": "gemini-antigravity",
-      "name": "Gemini CLI 同构包",
-      "kind": "dir",
-      "path": "refs/community/gemini-antigravity",
-      "watch": [
-        "**/*.md",
-        "**/*.MD",
-        "**/*.txt"
-      ],
-      "role": "competitor",
-      "why": "分域写法的另一套实现，用来对照我们的分域矩阵是否过密。"
-    },
-    {
-      "id": "benches",
-      "name": "横评题库",
-      "kind": "dir",
-      "path": "refs/community/benches",
-      "watch": [
-        "*.md",
-        "*.txt"
-      ],
-      "role": "bench",
-      "why": "题库变了意味着评测口径变了，比内核变了更值得警惕。"
-    },
-    {
       "id": "own-kernel",
       "name": "自家内核（armor/）",
       "kind": "dir",

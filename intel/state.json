@@ -1,1943 +1,1726 @@
 {
- "version": 1,
- "updatedAt": "2026-12-07T04:38:01.297Z",
- "sources": {
-  "fujiang-upstream": {
-   "digest": "d92f6695749721a9",
-   "count": 319,
-   "bytes": 5999472,
-   "at": "2026-12-07T04:30:21.074Z",
-   "files": {
-    ".claude-plugin/plugin.json": {
-     "sha": "85c6794c4f32a5b9",
-     "size": 874
-    },
-    ".mcp.json": {
-     "sha": "ee070034d55a9007",
-     "size": 237
-    },
-    "AGENTS.md": {
-     "sha": "4129f3b1148001bd",
-     "size": 9202
-    },
-    "HARNESS_PLUGIN.md": {
-     "sha": "83d41206a20cd84b",
-     "size": 26978
-    },
-    "README.md": {
-     "sha": "586867a7e85174cb",
-     "size": 52346
-    },
-    "THIRD_PARTY_NOTICES.txt": {
-     "sha": "ebe751e9d12e2064",
-     "size": 10068
-    },
-    "adapters/ghidra/README.md": {
-     "sha": "e4cd57bd94c9e367",
-     "size": 10499
-    },
-    "adapters/ghidra/jpype-patch/NOTICE.txt": {
-     "sha": "0f5c08a530626135",
-     "size": 1083
-    },
-    "adapters/ghidra/jpype-patch/README.md": {
-     "sha": "45a006f5b38a4119",
-     "size": 2452
-    },
-    "adapters/ghidra/local-project-path/NOTICE.txt": {
-     "sha": "f56955f68d39f352",
-     "size": 680
-    },
-    "adapters/ghidra/local-project-path/README.md": {
-     "sha": "8e14c194d57c2170",
-     "size": 2365
-    },
-    "adapters/ghidra/native-core/CMakeLists.txt": {
-     "sha": "41d9d2caafdb7290",
-     "size": 4710
-    },
-    "adapters/ghidra/native-core/README.md": {
-     "sha": "609393a1f1ba560f",
-     "size": 3077
-    },
-    "adapters/ghidra/projection-java/manifest.json": {
-     "sha": "4f066955689c6d98",
-     "size": 68004
-    },
-    "adapters/ghidra/runtime.json": {
-     "sha": "a1cdfd678266bb16",
-     "size": 260
-    },
-    "adapters/kernel/native-core/CMakeLists.txt": {
-     "sha": "d25fcc895e4e84ff",
-     "size": 4510
-    },
-    "adapters/kernel/native/Ghidra-LICENSE.txt": {
-     "sha": "1eb85fc97224598d",
-     "size": 11558
-    },
-    "adapters/kernel/native/build-proof.json": {
-     "sha": "a652adaaea068832",
-     "size": 14918
-    },
-    "adapters/kernel/native/zlib-README.txt": {
-     "sha": "b2a886423a98f47d",
-     "size": 578
-    },
-    "adapters/vmci/native/build-proof.json": {
-     "sha": "7bd3bd7aa110a9cb",
-     "size": 386
-    },
-    "adapters/x64dbg/README.md": {
-     "sha": "78f49c1eaa1acffd",
-     "size": 5491
-    },
-    "adapters/x64dbg/licenses/GleeBug-LICENSE.txt": {
-     "sha": "0c633c5f99640787",
-     "size": 1092
-    },
-    "adapters/x64dbg/licenses/Jansson-LICENSE.txt": {
-     "sha": "0c49df81b2498ca7",
-     "size": 1100
-    },
-    "adapters/x64dbg/licenses/NOTICE.txt": {
-     "sha": "768ef5a75c81553f",
-     "size": 2461
-    },
-    "adapters/x64dbg/licenses/Qt-GPL-3.0.txt": {
-     "sha": "0b383d5a63da644f",
-     "size": 35821
-    },
-    "adapters/x64dbg/licenses/Qt-LGPL-3.0.txt": {
-     "sha": "ea7d049c7705dc13",
-     "size": 7816
-    },
-    "adapters/x64dbg/licenses/TitanEngine-LICENSE.txt": {
-     "sha": "ea7d049c7705dc13",
-     "size": 7816
-    },
-    "adapters/x64dbg/licenses/XEDParse-LICENSE.txt": {
-     "sha": "ea7d049c7705dc13",
-     "size": 7816
-    },
-    "adapters/x64dbg/licenses/Zydis-LICENSE.txt": {
-     "sha": "77f4584207ed4f10",
-     "size": 1145
-    },
-    "adapters/x64dbg/licenses/asmjit-LICENSE.txt": {
-     "sha": "4cdf0c8f4ab8d54a",
-     "size": 875
-    },
-    "adapters/x64dbg/licenses/asmtk-LICENSE.txt": {
-     "sha": "ebecad7fd60b608c",
-     "size": 943
-    },
-    "adapters/x64dbg/licenses/license-sources.json": {
-     "sha": "79472e7dff0ab86c",
-     "size": 1577
-    },
-    "adapters/x64dbg/licenses/lz4-LICENSE.txt": {
-     "sha": "9fa1c97892934b38",
-     "size": 1333
-    },
-    "adapters/x64dbg/licenses/x64dbg-LICENSE.txt": {
-     "sha": "1791b618e0aab831",
-     "size": 36298
-    },
-    "adapters/x64dbg/licenses/x64dbg-dependencies.md": {
-     "sha": "fee8060e66c2b814",
-     "size": 1149
-    },
-    "adapters/x64dbg/native/build-proof.json": {
-     "sha": "91e74c1d43d63b3d",
-     "size": 2623
-    },
-    "adapters/x64dbg/native/sha256.json": {
-     "sha": "d039696257808bfa",
-     "size": 194
-    },
-    "adapters/x64dbg/requirements.txt": {
-     "sha": "6024dd5d4b98e233",
-     "size": 188
-    },
-    "agents/ig5-reverser.md": {
-     "sha": "9f36f843cd224675",
-     "size": 1318
-    },
-    "archive/history/AGENTS_FULL_20261024.md": {
-     "sha": "9627252d05bfcb49",
-     "size": 92015
-    },
-    "docs/AGENT_AUTONOMY.md": {
-     "sha": "9d37dc7ab0106960",
-     "size": 2635
-    },
-    "docs/API_TRACE.md": {
-     "sha": "b8b0d119c6582386",
-     "size": 10760
-    },
-    "docs/ARCHITECTURE.md": {
-     "sha": "9f1af9a83ad0207e",
-     "size": 15790
-    },
-    "docs/ARCHITECTURE_BLUEPRINT.md": {
-     "sha": "e9c55f010df853a3",
-     "size": 13962
-    },
-    "docs/AUTODISCOVERY.md": {
-     "sha": "b8214b0e6444d926",
-     "size": 7512
-    },
-    "docs/AUTONOMOUS_REVERSE_ARCHITECTURE.md": {
-     "sha": "b00385b505434fda",
-     "size": 48490
-    },
-    "docs/BITVECTOR_CANDIDATES.md": {
-     "sha": "beaa4f0eadd2d078",
-     "size": 6435
-    },
-    "docs/BITVECTOR_PROVIDER.md": {
-     "sha": "61e4f286d044fffa",
-     "size": 4562
-    },
-    "docs/BUILD.md": {
-     "sha": "e3eda8c97c4c555d",
-     "size": 4365
-    },
-    "docs/CALL_REL0.md": {
-     "sha": "8e19854ca84623dd",
-     "size": 2805
-    },
-    "docs/CAPABILITIES.md": {
-     "sha": "9e71cbd235e31154",
-     "size": 16513
-    },
-    "docs/CAPTURE.md": {
-     "sha": "ecd2b12d6ed180ee",
-     "size": 13453
-    },
-    "docs/CASE_INDEX.md": {
-     "sha": "ce8863f0acd05e57",
-     "size": 5662
-    },
-    "docs/CFF_OVERLAY.md": {
-     "sha": "f42eabe69e6a4c88",
-     "size": 3909
-    },
-    "docs/CFF_STATE.md": {
-     "sha": "f0cdce8865880978",
-     "size": 2246
-    },
-    "docs/CONTEXT200_JOIN.md": {
-     "sha": "0dca1eb275173192",
-     "size": 3430
-    },
-    "docs/CONTEXT208_JOIN.md": {
-     "sha": "7a10e75257647d1e",
-     "size": 3083
-    },
-    "docs/CONTEXT_WRITE_JOIN.md": {
-     "sha": "258dff3e0f762c22",
-     "size": 4697
-    },
-    "docs/CRYPTO_PROTOCOL.md": {
-     "sha": "9116407a7c8307c2",
-     "size": 14395
-    },
-    "docs/DELIVERY_NOTE.md": {
-     "sha": "487fed6e63f473e4",
-     "size": 10431
-    },
-    "docs/DEOBFUSCATION_STATE.md": {
-     "sha": "d267452e9d27a835",
-     "size": 12604
-    },
-    "docs/DEV_STATUS.md": {
-     "sha": "0f587389882daa4a",
-     "size": 2001
-    },
-    "docs/DSH_COMPATIBILITY.md": {
-     "sha": "900f0cf37ebbe4a5",
-     "size": 9792
-    },
-    "docs/ENTRY_CHAIN_DOMAIN.md": {
-     "sha": "95b8767ab0404961",
-     "size": 11445
-    },
-    "docs/EXPERIMENT_PLANNER.md": {
-     "sha": "1f3ba402f8a67f72",
-     "size": 4468
-    },
-    "docs/EXPERIMENT_SHADOW.md": {
-     "sha": "4859f31a6a600d49",
-     "size": 5085
-    },
-    "docs/FUSION_ACCEPTANCE.md": {
-     "sha": "324d0b03a513a78b",
-     "size": 2891
-    },
-    "docs/FUSION_FOUNDATION.md": {
-     "sha": "469a817dc62b58b6",
-     "size": 4725
-    },
-    "docs/FUSION_UI.md": {
-     "sha": "6bd49c6e9251ea1b",
-     "size": 2115
-    },
-    "docs/GUEST_DEBUG.md": {
-     "sha": "1ec6c9aa9f168120",
-     "size": 10804
-    },
-    "docs/HANDLER208_RELOCATION.md": {
-     "sha": "19f0ce6372b6bda0",
-     "size": 3658
-    },
-    "docs/INTERNAL_COMPOSITION.md": {
-     "sha": "844f381e87576f3e",
-     "size": 4663
-    },
-    "docs/INVESTIGATION_UPGRADE.md": {
-     "sha": "bee1710da81ac8f2",
-     "size": 5883
-    },
-    "docs/INVESTIGATION_WORKFLOW.md": {
-     "sha": "eca7e252162c4291",
-     "size": 7009
-    },
-    "docs/JAVA_PROJECTION.md": {
-     "sha": "ee36a1944630a7a3",
-     "size": 4760
-    },
-    "docs/KNOWLEDGE_RESEARCH.md": {
-     "sha": "b8af7be4fef1e35c",
-     "size": 6262
-    },
-    "docs/LCM_MEMORY.md": {
-     "sha": "9d04d5bafe9b98cd",
-     "size": 8881
-    },
-    "docs/LCM_THEORY.md": {
-     "sha": "6c4d11ad7a9a88b1",
-     "size": 7373
-    },
-    "docs/LIFTER.md": {
-     "sha": "eb8d29cdfa4f0d5d",
-     "size": 11270
-    },
-    "docs/LIMITATIONS.md": {
-     "sha": "c107b1fdcf2c2ba4",
-     "size": 12075
-    },
-    "docs/M3_M4_CAPABILITY_MATRIX.md": {
-     "sha": "e527c5bac17b5dd7",
-     "size": 7449
-    },
-    "docs/MACOS_RUNTIME.md": {
-     "sha": "983e42bc023f7710",
-     "size": 7687
-    },
-    "docs/METHOD_APPLICABILITY.md": {
-     "sha": "aabfbb8160c9b82f",
-     "size": 4730
-    },
-    "docs/MOBILE.md": {
-     "sha": "185b457804021086",
-     "size": 2846
-    },
-    "docs/MODERN_PROTECTION_CORPUS.md": {
-     "sha": "db0de985910f09ce",
-     "size": 22298
-    },
-    "docs/MODULE_MAP.md": {
-     "sha": "6f6dddae2b1f6772",
-     "size": 7576
-    },
-    "docs/NATIVE_STORE_EVENTS.md": {
-     "sha": "8f37c57bc01b2f85",
-     "size": 4381
-    },
-    "docs/OPAQUE_COMPOSITION.md": {
-     "sha": "0e4ed3a8d399dc00",
-     "size": 4711
-    },
-    "docs/OPAQUE_PROJECTION.md": {
-     "sha": "62f5c05ff4ceac2a",
-     "size": 4731
-    },
-    "docs/OPAQUE_STATUS_COMPOSITION.md": {
-     "sha": "b358581d2a7c87f9",
-     "size": 4961
-    },
-    "docs/OPAQUE_STATUS_PROJECTION.md": {
-     "sha": "c1348393d039f002",
-     "size": 5303
-    },
-    "docs/PATH_DISCOVERY.md": {
-     "sha": "a7e8ba37aa5a0727",
-     "size": 4145
-    },
-    "docs/PROTECTION_CAPABILITY_MATRIX.md": {
-     "sha": "b10842a8eca1fe19",
-     "size": 8836
-    },
-    "docs/PROTECTION_CORPUS.md": {
-     "sha": "02af692138a2bdd3",
-     "size": 5237
-    },
-    "docs/RELEASE_1.1.0.md": {
-     "sha": "85ac90bdbef424c3",
-     "size": 3225
-    },
-    "docs/RELEASE_1.2.0.md": {
-     "sha": "08dbd4b9b9e1b3f2",
-     "size": 3154
-    },
-    "docs/RELEASE_1.3.0.md": {
-     "sha": "8a422be2e5aae94c",
-     "size": 1739
-    },
-    "docs/RELEASE_1.4.0.md": {
-     "sha": "a8e7b5f813c4092d",
-     "size": 3994
-    },
-    "docs/RELEASE_1.6.0.md": {
-     "sha": "a78699b451a74ed2",
-     "size": 4725
-    },
-    "docs/REMEDIATION.md": {
-     "sha": "f6671a24708163c9",
-     "size": 4626
-    },
-    "docs/RESEARCH_DISCOVERY.md": {
-     "sha": "0d75e42ec712d3ab",
-     "size": 2264
-    },
-    "docs/RESEARCH_PROPERTIES.md": {
-     "sha": "7a658cebf7b9210b",
-     "size": 5205
-    },
-    "docs/RESEARCH_STATE.md": {
-     "sha": "77bc78571a7d4af9",
-     "size": 7670
-    },
-    "docs/RESEARCH_V2.md": {
-     "sha": "797921bc1c0e7f21",
-     "size": 9980
-    },
-    "docs/RESEARCH_VERIFICATION.md": {
-     "sha": "07e93dc0abf982ae",
-     "size": 6956
-    },
-    "docs/REVERSE_WORKFLOW_SOURCE_REVIEW.md": {
-     "sha": "0e21bc31dd05e369",
-     "size": 12038
-    },
-    "docs/RULE_MATCHING.md": {
-     "sha": "10920032cb64033f",
-     "size": 9292
-    },
-    "docs/SCRIPT_API.md": {
-     "sha": "31e97826b9ebc831",
-     "size": 10842
-    },
-    "docs/SCYLLAHIDE.md": {
-     "sha": "70bb9799f8ac18f2",
-     "size": 3179
-    },
-    "docs/SELF_CONTAINED_KERNEL.md": {
-     "sha": "dd17735b3b5cb0d8",
-     "size": 8000
-    },
-    "docs/STATE_COMPOSITION.md": {
-     "sha": "758aae0b6665a681",
-     "size": 11753
-    },
-    "docs/STATE_PROJECTION.md": {
-     "sha": "d3b67969cad68d85",
-     "size": 17066
-    },
-    "docs/SUBAGENT_WORKFLOW.md": {
-     "sha": "6c3493a9d92a3a2d",
-     "size": 6666
-    },
-    "docs/TOOL_SURFACE.md": {
-     "sha": "3020bc7327740223",
-     "size": 4237
-    },
-    "docs/TRACE_RECOVERY.md": {
-     "sha": "2c262ed2b3487a4b",
-     "size": 30698
-    },
-    "docs/TRAFFIC_CORRELATION.md": {
-     "sha": "321ad4b9f5b0f4b7",
-     "size": 6529
-    },
-    "docs/TRANSITION_CHAIN.md": {
-     "sha": "4ad7a614fffe1a8f",
-     "size": 3478
-    },
-    "docs/UXR_BASELINE.md": {
-     "sha": "1a4534dc5716923d",
-     "size": 5617
-    },
-    "docs/UXR_USAGE.md": {
-     "sha": "6202abba12367e3a",
-     "size": 6430
-    },
-    "docs/VMP38_RESEARCH.md": {
-     "sha": "807939a2f70e5278",
-     "size": 2588
-    },
-    "docs/VM_ADDRESS_ROLES.md": {
-     "sha": "2d7427c50c8ab850",
-     "size": 3444
-    },
-    "docs/VM_CONTEXT_MODEL.md": {
-     "sha": "11f32274d744056e",
-     "size": 2160
-    },
-    "docs/VM_FETCH_FLOW.md": {
-     "sha": "ed07ec141b122e68",
-     "size": 19052
-    },
-    "docs/VM_INSTANCES.md": {
-     "sha": "ff3d7438e9b211fa",
-     "size": 1756
-    },
-    "docs/VM_MODEL_RESEARCH.md": {
-     "sha": "e162cd20a1121979",
-     "size": 3253
-    },
-    "docs/VM_OBSERVATIONS.md": {
-     "sha": "367b5f1f2a9fabc5",
-     "size": 3168
-    },
-    "docs/VM_PHASE_MODEL.md": {
-     "sha": "9ddf486959874bd6",
-     "size": 9986
-    },
-    "docs/VM_RECOVERY_FRAMEWORK.md": {
-     "sha": "72b50d85f0dbfbe9",
-     "size": 28804
-    },
-    "docs/VM_RESEARCH_PROGRESSION.md": {
-     "sha": "148d03ad23734eae",
-     "size": 13151
-    },
-    "docs/XDEC_INTEGRATION_CONTRACT.md": {
-     "sha": "4b8201808f730f0c",
-     "size": 6010
-    },
-    "docs/release-1.2.0/assets.json": {
-     "sha": "29d19834b02e467b",
-     "size": 3373381
-    },
-    "docs/release-1.2.0/syntax.json": {
-     "sha": "1251fae6d2718308",
-     "size": 129
-    },
-    "docs/review/ARCHITECTURE_REVIEW_20261024.md": {
-     "sha": "575dd7ca61e6498a",
-     "size": 8670
-    },
-    "docs/review/REVIEW_CHECKLIST.md": {
-     "sha": "5ad4cf18aac5a713",
-     "size": 22213
-    },
-    "docs/review/ledger.json": {
-     "sha": "1a3ead83938c9dcb",
-     "size": 40565
-    },
-    "docs/review/review-20261024/FIXES.md": {
-     "sha": "427a1d3e8428cf59",
-     "size": 5672
-    },
-    "docs/review/review-20261024/LEGACY_LOCK_RECOVERY.md": {
-     "sha": "98f842bc829644e4",
-     "size": 1521
-    },
-    "docs/review/review-20261024/REPORT.md": {
-     "sha": "8cc39af44b89b1d7",
-     "size": 18662
-    },
-    "docs/review/review-20261024/RE_REVIEW.md": {
-     "sha": "37698f0d024f2915",
-     "size": 6516
-    },
-    "docs/review/review-20261024/coverage.json": {
-     "sha": "09f62c34bf930de9",
-     "size": 11099
-    },
-    "docs/review/review-20261024/node-evidence.json": {
-     "sha": "53974a640a91a70a",
-     "size": 698
-    },
-    "docs/review/review-20261024/python-evidence.json": {
-     "sha": "aa33733c0d270889",
-     "size": 1782
-    },
-    "docs/review/review-20261024/recheck/desktop-final.json": {
-     "sha": "11ab300bcfd75a62",
-     "size": 158
-    },
-    "docs/review/review-20261024/recheck/desktop-start.json": {
-     "sha": "3f32319f9ffe5f20",
-     "size": 3148
-    },
-    "docs/review/review-20261024/recheck/five-file-hashes.json": {
-     "sha": "d04fbd2ff8e6505b",
-     "size": 2421
-    },
-    "docs/review/review-20261024/recheck/host-version.json": {
-     "sha": "f641b742ff16b536",
-     "size": 3889
-    },
-    "docs/review/review-20261024/recheck/smoke-verification.json": {
-     "sha": "f69991bd5a059c48",
-     "size": 605
-    },
-    "docs/review/review-20261024/source-snapshot.json": {
-     "sha": "a1487f9554b50951",
-     "size": 5460
-    },
-    "docs/review/review-20261024/source-verification.json": {
-     "sha": "58adf0e7ec0d9979",
-     "size": 11070
-    },
-    "docs/review/review-20261026/CONTRACTS.md": {
-     "sha": "6d2a2729f7024f80",
-     "size": 3077
-    },
-    "docs/review/review-20261026/DELEGATED_ACCEPTANCE.md": {
-     "sha": "8124c56e5ad3e83a",
-     "size": 6411
-    },
-    "docs/review/review-20261026/R8_R9_PLAN.md": {
-     "sha": "efa0fa632f1b44c7",
-     "size": 3979
-    },
-    "docs/review/review-20261026/REVIEW.md": {
-     "sha": "84d93631e61a3da6",
-     "size": 5608
-    },
-    "docs/review/review-20261026/VERSION_1.3.0_REVIEW.md": {
-     "sha": "cb3c1bfb85d0a43e",
-     "size": 1862
-    },
-    "docs/review/review-20261026/contract-decisions.json": {
-     "sha": "ce79fb6c4bfefbcc",
-     "size": 6192
-    },
-    "docs/review/review-20261026/delegated-checks.json": {
-     "sha": "9b30cec8fa3354d9",
-     "size": 4228
-    },
-    "docs/review/review-20261026/delegated-coverage.json": {
-     "sha": "7c71281b72def50c",
-     "size": 29849
-    },
-    "docs/review/review-20261026/version-1.3.0-coverage.json": {
-     "sha": "244fc609f93762be",
-     "size": 1034
-    },
-    "docs/review/review-20261122/DELEGATED_ACCEPTANCE.md": {
-     "sha": "23df97e7c41e5e70",
-     "size": 4538
-    },
-    "docs/review/review-20261122/REVIEW_BRIEF.md": {
-     "sha": "6468ece49c8d2de8",
-     "size": 5282
-    },
-    "docs/review/review-20261122/delegated-coverage.json": {
-     "sha": "99548cd150461dfb",
-     "size": 3206
-    },
-    "docs/schemas/verification-result-v2.schema.json": {
-     "sha": "d35cd5c59f4ad888",
-     "size": 11475
-    },
-    "docs/uxr/CONTINUATION-20261023.md": {
-     "sha": "d0a2c09da0ef064a",
-     "size": 6299
-    },
-    "docs/uxr/FINAL-ACCEPTANCE-20261024.md": {
-     "sha": "a74ac6c60ae786c8",
-     "size": 5988
-    },
-    "docs/uxr/UXR-00-HANDOFF.md": {
-     "sha": "109d5c0e818d773c",
-     "size": 1269
-    },
-    "docs/uxr/UXR-01-HANDOFF.md": {
-     "sha": "4f1962ad70a1ff5c",
-     "size": 1716
-    },
-    "docs/uxr/UXR-02-HANDOFF.md": {
-     "sha": "6f9800a43128ae6d",
-     "size": 1603
-    },
-    "docs/uxr/UXR-03-HANDOFF.md": {
-     "sha": "639a6bc41e343cd0",
-     "size": 1401
-    },
-    "docs/uxr/UXR-04-HANDOFF.md": {
-     "sha": "ca7990c9bba43c30",
-     "size": 1675
-    },
-    "docs/uxr/UXR-05-HANDOFF.md": {
-     "sha": "49a61065b09354f6",
-     "size": 1507
-    },
-    "docs/uxr/UXR-06-HANDOFF.md": {
-     "sha": "5e0ca9aa86791899",
-     "size": 1710
-    },
-    "docs/uxr/UXR-07-HANDOFF.md": {
-     "sha": "04ce8cdc3454b8be",
-     "size": 5407
-    },
-    "docs/uxr/baseline/fixtures.json": {
-     "sha": "6f5c8acb7a6a78f5",
-     "size": 6468
-    },
-    "docs/uxr/baseline/tools.json": {
-     "sha": "a1515f74ad747982",
-     "size": 186957
-    },
-    "docs/uxr/baseline/workspace.json": {
-     "sha": "c9a1687330dec86d",
-     "size": 25892
-    },
-    "docs/uxr/completion-syntax.json": {
-     "sha": "726defc85ddbf2d9",
-     "size": 129
-    },
-    "docs/uxr/continuation-acceptance.json": {
-     "sha": "6839e33d280760a3",
-     "size": 2216
-    },
-    "docs/uxr/continuation-syntax.json": {
-     "sha": "ca9ecf07533dc47f",
-     "size": 129
-    },
-    "docs/uxr/final-syntax.json": {
-     "sha": "e5dfaaf5af622cd8",
-     "size": 175
-    },
-    "docs/uxr/host-recovery-audit.json": {
-     "sha": "9346d8faa79f8ae4",
-     "size": 3889
-    },
-    "docs/uxr/live-host.json": {
-     "sha": "2afd7afcf1585fc8",
-     "size": 891
-    },
-    "docs/uxr/problems.json": {
-     "sha": "24ddf0d4f244d97c",
-     "size": 2262
-    },
-    "docs/uxr/release-syntax.json": {
-     "sha": "71c9a086f28fb052",
-     "size": 175
-    },
-    "docs/uxr/source-manifest.json": {
-     "sha": "0ee5dee24cb6474c",
-     "size": 3713
-    },
-    "docs/uxr/syntax.json": {
-     "sha": "4e2027d536193f7a",
-     "size": 175
-    },
-    "hosts/antigravity/README.md": {
-     "sha": "3cbedb3bfd0b3f01",
-     "size": 3841
-    },
-    "hosts/antigravity/agents/ig5-reverser.md": {
-     "sha": "e2ee0f57a8327fb9",
-     "size": 1688
-    },
-    "hosts/antigravity/plugin.json": {
-     "sha": "da434e25cd779bb3",
-     "size": 1028
-    },
-    "hosts/antigravity/rules/AGENTS.md": {
-     "sha": "737b1a036ed96d3a",
-     "size": 3124
-    },
-    "hosts/antigravity/sidecars/ig5_panel/package.json": {
-     "sha": "b6e872c97cfd34a3",
-     "size": 185
-    },
-    "hosts/antigravity/sidecars/ig5_panel/sidecar.json": {
-     "sha": "5760695d1291c443",
-     "size": 740
-    },
-    "hosts/antigravity/skills/ig5/SKILL.md": {
-     "sha": "6126af7f49e3c8a0",
-     "size": 2302
-    },
-    "llms.txt": {
-     "sha": "569271dbb8252023",
-     "size": 6958
-    },
-    "package.json": {
-     "sha": "a612d0833d072364",
-     "size": 19089
-    },
-    "scripts/distribution.json": {
-     "sha": "718abba6307e4d0e",
-     "size": 1225
-    },
-    "scripts/evals/README.md": {
-     "sha": "c4519a315b43723a",
-     "size": 2538
-    },
-    "scripts/evals/assets/data-01.json": {
-     "sha": "0649a387b762c443",
-     "size": 61
-    },
-    "scripts/evals/assets/data-02.json": {
-     "sha": "476ab225f7b6d080",
-     "size": 57
-    },
-    "scripts/evals/assets/data-03.json": {
-     "sha": "0649a387b762c443",
-     "size": 61
-    },
-    "scripts/evals/assets/data-04.json": {
-     "sha": "476ab225f7b6d080",
-     "size": 57
-    },
-    "scripts/evals/assets/data-05.json": {
-     "sha": "0649a387b762c443",
-     "size": 61
-    },
-    "scripts/evals/assets/dynamic-01.json": {
-     "sha": "73dae73506afdf4d",
-     "size": 110
-    },
-    "scripts/evals/assets/dynamic-02.json": {
-     "sha": "f83e6733f91c720e",
-     "size": 110
-    },
-    "scripts/evals/assets/dynamic-03.json": {
-     "sha": "e7d4c29559ba8395",
-     "size": 110
-    },
-    "scripts/evals/assets/dynamic-04.json": {
-     "sha": "36a2eb5f8a3d1774",
-     "size": 110
-    },
-    "scripts/evals/assets/dynamic-05.json": {
-     "sha": "4449c74a0c574b28",
-     "size": 110
-    },
-    "scripts/evals/assets/static-01.json": {
-     "sha": "ad5e810e9b7bd716",
-     "size": 116
-    },
-    "scripts/evals/assets/static-02.json": {
-     "sha": "48749c296d651efa",
-     "size": 116
-    },
-    "scripts/evals/assets/static-03.json": {
-     "sha": "483d2518698a124e",
-     "size": 116
-    },
-    "scripts/evals/assets/static-04.json": {
-     "sha": "6e7da7aa6020e843",
-     "size": 116
-    },
-    "scripts/evals/assets/static-05.json": {
-     "sha": "ce33745d25b9a83d",
-     "size": 116
-    },
-    "scripts/evals/assets/targets.freeze.json": {
-     "sha": "2e27a4f22b208eae",
-     "size": 9852
-    },
-    "scripts/evals/assets/vm-01.json": {
-     "sha": "9a4dc1ccad5ae478",
-     "size": 113
-    },
-    "scripts/evals/assets/vm-02.json": {
-     "sha": "22806c3889f979f3",
-     "size": 113
-    },
-    "scripts/evals/assets/vm-03.json": {
-     "sha": "d9077bd12a48a54b",
-     "size": 113
-    },
-    "scripts/evals/assets/vm-04.json": {
-     "sha": "0583fbe375fc4f68",
-     "size": 113
-    },
-    "scripts/evals/assets/vm-05.json": {
-     "sha": "e44951fb6f69abe2",
-     "size": 113
-    },
-    "scripts/evals/cases/data-01.json": {
-     "sha": "5b940fb67d159c2e",
-     "size": 1305
-    },
-    "scripts/evals/cases/data-02.json": {
-     "sha": "80b558ea4082818a",
-     "size": 1314
-    },
-    "scripts/evals/cases/data-03.json": {
-     "sha": "510edb9c421c35e8",
-     "size": 1314
-    },
-    "scripts/evals/cases/data-04.json": {
-     "sha": "2d5badbbfefc8371",
-     "size": 1310
-    },
-    "scripts/evals/cases/data-05.json": {
-     "sha": "62a51da3dcd86e67",
-     "size": 1316
-    },
-    "scripts/evals/cases/dynamic-01.json": {
-     "sha": "7971ada9867cf899",
-     "size": 1938
-    },
-    "scripts/evals/cases/dynamic-02.json": {
-     "sha": "a8e78362440c81b5",
-     "size": 1941
-    },
-    "scripts/evals/cases/dynamic-03.json": {
-     "sha": "d009abf8c768097c",
-     "size": 1956
-    },
-    "scripts/evals/cases/dynamic-04.json": {
-     "sha": "8c69ab517df5a779",
-     "size": 1940
-    },
-    "scripts/evals/cases/dynamic-05.json": {
-     "sha": "903e537b4cb3a306",
-     "size": 1946
-    },
-    "scripts/evals/cases/static-01.json": {
-     "sha": "e4c757fcf2c66b4b",
-     "size": 1865
-    },
-    "scripts/evals/cases/static-02.json": {
-     "sha": "00ba9af3c138689c",
-     "size": 1862
-    },
-    "scripts/evals/cases/static-03.json": {
-     "sha": "9315eecad5283f58",
-     "size": 1856
-    },
-    "scripts/evals/cases/static-04.json": {
-     "sha": "2af6a8e0768a8512",
-     "size": 1861
-    },
-    "scripts/evals/cases/static-05.json": {
-     "sha": "679016ed7ab502ec",
-     "size": 1855
-    },
-    "scripts/evals/cases/vm-01.json": {
-     "sha": "820ca51a2749203a",
-     "size": 1893
-    },
-    "scripts/evals/cases/vm-02.json": {
-     "sha": "63e2281e50311ad9",
-     "size": 1896
-    },
-    "scripts/evals/cases/vm-03.json": {
-     "sha": "e853c70bb2f08a13",
-     "size": 1896
-    },
-    "scripts/evals/cases/vm-04.json": {
-     "sha": "8f6295df77f89aa3",
-     "size": 1901
-    },
-    "scripts/evals/cases/vm-05.json": {
-     "sha": "9f76207ddfc160e5",
-     "size": 1916
-    },
-    "scripts/evals/semantic_discovery/README.md": {
-     "sha": "f250dc4b0b1fbb62",
-     "size": 1936
-    },
-    "scripts/fixtures/method-public-v2/CURRENT.json": {
-     "sha": "1385381b6d45dbd3",
-     "size": 197
-    },
-    "scripts/fixtures/method-public-v2/chunks/0c78eacac1f4705cd7657eec81cb42a84b260feaf8d3e7358bc5160615ea50e3.txt": {
-     "sha": "704caa83e79628b9",
-     "size": 3284
-    },
-    "scripts/fixtures/method-public-v2/chunks/2d35ceda1de074fcca29e75a5ef485f985bcd87b1f1c856d0f23a975303c7d44.txt": {
-     "sha": "9c372e22f2485afe",
-     "size": 3221
-    },
-    "scripts/fixtures/method-public-v2/chunks/48afc365cf63604d40218b1de0f17e25d1ea2d72d287dc83f2aa14255d01651c.txt": {
-     "sha": "5d7f73074913ce3f",
-     "size": 3322
-    },
-    "scripts/fixtures/method-public-v2/chunks/8bc8f30a54acb1396721194689f48880e7dee27c97b974f51c6e0132b750b25d.txt": {
-     "sha": "f273f154edaec026",
-     "size": 3204
-    },
-    "scripts/fixtures/method-public-v2/chunks/955601225708427ded60d8effde6d0db4247fd0a34ca8842e03b667497fdf8d5.txt": {
-     "sha": "f9695306ab706cfb",
-     "size": 3128
-    },
-    "scripts/fixtures/method-public-v2/chunks/9c722ff84aaefb94908a56fd993e11f90b8f9e7d6b56563db63dd63e5acd57e3.txt": {
-     "sha": "7435c2b72bb39914",
-     "size": 3200
-    },
-    "scripts/fixtures/method-public-v2/chunks/a9b9f9674ebe5288ec756f3c17f9178c3337ca5a936a1018362bd8e422b2494d.txt": {
-     "sha": "c72b4ff09bfa414e",
-     "size": 3278
-    },
-    "scripts/fixtures/method-public-v2/chunks/bf700c023e2d93c7a49ec772b4bbf6a34eaf86a04f8d00bae05156ffc061b235.txt": {
-     "sha": "1e26c299e90ff65a",
-     "size": 3297
-    },
-    "scripts/fixtures/method-public-v2/chunks/c7605f178a249f8a379c050476e0510572ff1a63cd126e5c5764945720abef9d.txt": {
-     "sha": "37a3f84c08f4974b",
-     "size": 3336
-    },
-    "scripts/fixtures/method-public-v2/chunks/d1286ccfe3a68461b9928dea4fed3149014c8901bee63f1276ceafa5e6654dd6.txt": {
-     "sha": "a445ec891d9a63fa",
-     "size": 3373
-    },
-    "scripts/fixtures/method-public-v2/generations/65681df30d953f14e4c8de1105f8b5916fbac0fc00d879ff038d207d9739be07.json": {
-     "sha": "65681df30d953f14",
-     "size": 21621
-    },
-    "scripts/fixtures/method-public-v2/records/05c511b4045da9dbf7976123d813ad989851a37ca00a6d0851e02c5538482edb.json": {
-     "sha": "05c511b4045da9db",
-     "size": 5231
-    },
-    "scripts/fixtures/method-public-v2/records/07e72276676819b4b9411d10ddaf78b1941ef2d0f9f7409149aa3a99ec1fb44d.json": {
-     "sha": "07e72276676819b4",
-     "size": 5175
-    },
-    "scripts/fixtures/method-public-v2/records/10c29afede43752f86ced207105c40854629f55b0500bb5fe55db852f6e5ce02.json": {
-     "sha": "10c29afede43752f",
-     "size": 5244
-    },
-    "scripts/fixtures/method-public-v2/records/1c168079e1465243bff3e37bbf836e9d242cb68cb4e17b4568a2ed45e4e2c0b4.json": {
-     "sha": "1c168079e1465243",
-     "size": 5161
-    },
-    "scripts/fixtures/method-public-v2/records/2a3e6daef471b12a6e9db59da9ced931775809d660c03029b3d9a905d3446b3e.json": {
-     "sha": "2a3e6daef471b12a",
-     "size": 5296
-    },
-    "scripts/fixtures/method-public-v2/records/5fbfbc1108f8f615072cbedd7b6d58d4a62af7dfad70eb1baa6005010bbcc46d.json": {
-     "sha": "5fbfbc1108f8f615",
-     "size": 5172
-    },
-    "scripts/fixtures/method-public-v2/records/6921a449f0ab3ace831528fcde3a9996d1d4cee0f9add0b182bcca1f5ba630c8.json": {
-     "sha": "6921a449f0ab3ace",
-     "size": 5160
-    },
-    "scripts/fixtures/method-public-v2/records/8623079a74ef5d53519872205f1414ef54c279eafff7dd6ef555a22538fceabb.json": {
-     "sha": "8623079a74ef5d53",
-     "size": 5111
-    },
-    "scripts/fixtures/method-public-v2/records/ab61556c938e002a666362dfe6ee15fb0356cf02727edce01364896b6a0e81e3.json": {
-     "sha": "ab61556c938e002a",
-     "size": 5290
-    },
-    "scripts/fixtures/method-public-v2/records/f1d73dba6ddf6fc027b9f1a73ba7c74ccf0e0147e3ea21744ebd1825d55044ee.json": {
-     "sha": "f1d73dba6ddf6fc0",
-     "size": 5196
-    },
-    "scripts/fixtures/modern_corpus.json": {
-     "sha": "adc1d3be723f8bc5",
-     "size": 223721
-    },
-    "scripts/fixtures/projection_bsf_cases.json": {
-     "sha": "828b0bacf8e0daf9",
-     "size": 6815
-    },
-    "scripts/fixtures/projection_bsr_cases.json": {
-     "sha": "9ff6a3f6693bda6e",
-     "size": 6063
-    },
-    "scripts/fixtures/projection_bswap_cases.json": {
-     "sha": "d2eeb8f36c292a61",
-     "size": 12454
-    },
-    "scripts/fixtures/projection_guarded_cases.json": {
-     "sha": "19795dcd44b8c027",
-     "size": 11976
-    },
-    "scripts/fixtures/projection_opaque.json": {
-     "sha": "064f908645535636",
-     "size": 32248
-    },
-    "scripts/fixtures/projection_status.json": {
-     "sha": "09b9c27f08a92525",
-     "size": 4530
-    },
-    "scripts/fixtures/projection_status_barriers.json": {
-     "sha": "48e4a02a1db43a7c",
-     "size": 35966
-    },
-    "scripts/fixtures/protection_capability_matrix.json": {
-     "sha": "415af0152360a37b",
-     "size": 16414
-    },
-    "scripts/fixtures/protection_corpus.json": {
-     "sha": "ab3ad41fcace0a87",
-     "size": 90151
-    },
-    "scripts/fixtures/research_import_sources.json": {
-     "sha": "b4f5323f73ee0e85",
-     "size": 3526
-    },
-    "scripts/fixtures/vm_recovery_case.example.json": {
-     "sha": "df6ef90c72131dcd",
-     "size": 521
-    },
-    "scripts/fixtures/vmp_samples.json": {
-     "sha": "db8c03ef43786da0",
-     "size": 3321
-    },
-    "scripts/fixtures/vmp_traces.json": {
-     "sha": "6b2c6f7d13688c61",
-     "size": 916
-    },
-    "skills/ig5-crypto/SKILL.md": {
-     "sha": "e501d2c9b43c9385",
-     "size": 6542
-    },
-    "skills/ig5-debug-live/SKILL.md": {
-     "sha": "c2a5cc5c46ae22eb",
-     "size": 4826
-    },
-    "skills/ig5-deep-dive/SKILL.md": {
-     "sha": "5edd997a94231ccd",
-     "size": 8058
-    },
-    "skills/ig5-diff/SKILL.md": {
-     "sha": "7ffe83a8a6f478ed",
-     "size": 3948
-    },
-    "skills/ig5-patch-and-sign/SKILL.md": {
-     "sha": "d0b7df7b81b62d97",
-     "size": 4366
-    },
-    "skills/ig5-protocol/SKILL.md": {
-     "sha": "61d357e3c0f66468",
-     "size": 11368
-    },
-    "skills/ig5-reverse-agent/SKILL.md": {
-     "sha": "3094a4a901437916",
-     "size": 10007
-    },
-    "skills/ig5-reverse-agent/references/evidence.md": {
-     "sha": "21f04e43dd8063f2",
-     "size": 4038
-    },
-    "skills/ig5-reverse-agent/references/handler-semantics.md": {
-     "sha": "d5847a411de4215c",
-     "size": 20108
-    },
-    "skills/ig5-reverse-agent/references/research-evaluation.md": {
-     "sha": "77734668d4933649",
-     "size": 5663
-    },
-    "skills/ig5-reverse-agent/references/strategy.md": {
-     "sha": "a09dd990db9aacd1",
-     "size": 10256
-    },
-    "skills/ig5-reverse-agent/references/unpacking.md": {
-     "sha": "13ad578548010936",
-     "size": 5142
-    },
-    "skills/ig5-triage/SKILL.md": {
-     "sha": "b1522fa58d2aa525",
-     "size": 3808
-    },
-    "third_party/lcm/PROVENANCE.json": {
-     "sha": "5a0aff126e621c67",
-     "size": 15422
-    },
-    "third_party/lcm/build-package-lock.json": {
-     "sha": "65187cd949d78a15",
-     "size": 15339
-    },
-    "third_party/lcm/build-package.json": {
-     "sha": "51c3e9c85a0ffeae",
-     "size": 106
-    },
-    "third_party/scyllahide-licenses/COPYING-diStorm-3.3.3.txt": {
-     "sha": "eeb2e34218ff1944",
-     "size": 1685
-    },
-    "third_party/scyllahide-licenses/NOTICE.txt": {
-     "sha": "4d3e474de90c55c9",
-     "size": 369
-    },
-    "third_party/x64dbg-build/NOTICE.txt": {
-     "sha": "dec6f2bf029eb395",
-     "size": 1430
-    },
-    "third_party/x64dbg-build/README.md": {
-     "sha": "11d65eb9affb7624",
-     "size": 2752
-    },
-    "third_party/x64dbg-build/TitanEngine-LICENSE.txt": {
-     "sha": "ea7d049c7705dc13",
-     "size": 7816
-    },
-    "third_party/x64dbg-build/build-lock.json": {
-     "sha": "c99fce6881b97238",
-     "size": 5019
-    },
-    "third_party/x64dbg-build/x64dbg-LICENSE.txt": {
-     "sha": "1791b618e0aab831",
-     "size": 36298
-    },
-    "tools/ci/gate.json": {
-     "sha": "d7498762eb9980c4",
-     "size": 31930
-    },
-    "tools/ci/module-map.json": {
-     "sha": "455a5795c153847f",
-     "size": 3330
-    },
-    "tools/ci/sample-specific.json": {
-     "sha": "09ad4f7e2dccc4b2",
-     "size": 1126
-    },
-    "vendor/rea/provenance.json": {
-     "sha": "7546e5fcf662c76e",
-     "size": 2024
-    },
-    "worker/requirements-emulation.txt": {
-     "sha": "f8a496755c40cf56",
-     "size": 183
-    },
-    "worker/requirements-trace.txt": {
-     "sha": "499dbe32606b38d1",
-     "size": 193
-    },
-    "worker/trace_vendor/NOTICE.txt": {
-     "sha": "8b3fc6a20ed4b5f4",
-     "size": 1267
-    },
-    "worker/trace_vendor/ig5-manifest.json": {
-     "sha": "65bf673f1c4304cc",
-     "size": 5631
-    },
-    "worker/trace_vendor/licenses/bitwuzla.txt": {
-     "sha": "fbf1904c8fa1b111",
-     "size": 1286
-    },
-    "worker/trace_vendor/licenses/capstone-llvm.txt": {
-     "sha": "dfdca2d7fdbabfd9",
-     "size": 3331
-    },
-    "worker/trace_vendor/licenses/capstone.txt": {
-     "sha": "65e9ed46a59976ed",
-     "size": 1687
-    },
-    "worker/trace_vendor/licenses/gcc-gpl3.txt": {
-     "sha": "8ceb4b9ee5adedde",
-     "size": 35147
-    },
-    "worker/trace_vendor/licenses/gcc-runtime-exception.txt": {
-     "sha": "9d6b43ce4d8de0c8",
-     "size": 3324
-    },
-    "worker/trace_vendor/licenses/llvm.txt": {
-     "sha": "8d85c1057d742e59",
-     "size": 15141
-    },
-    "worker/trace_vendor/licenses/python-windows.txt": {
-     "sha": "e502c6b880ff58d6",
-     "size": 36874
-    },
-    "worker/trace_vendor/licenses/sources.json": {
-     "sha": "c21b1afc6b41930b",
-     "size": 846
-    },
-    "worker/trace_vendor/licenses/z3.txt": {
-     "sha": "e617cad2ab9347e3",
-     "size": 1096
-    },
-    "worker/trace_vendor/triton_library-1.0.0rc4.dist-info/LICENSE.txt": {
-     "sha": "6c4d108e83885754",
-     "size": 11389
-    },
-    "worker/trace_vendor/triton_library-1.0.0rc4.dist-info/top_level.txt": {
-     "sha": "581888672bfa9fd6",
-     "size": 7
-    },
-    "worker/vendor/NOTICE.txt": {
-     "sha": "865f9ceb7b322a12",
-     "size": 1566
-    },
-    "worker/vendor/runtime-subset.json": {
-     "sha": "53e9668a4ab9f4b5",
-     "size": 594
-    },
-    "worker/vendor/unicorn-2.1.4.dist-info/top_level.txt": {
-     "sha": "a4f46e24fab6ce43",
-     "size": 9
+  "version": 1,
+  "updatedAt": "2026-12-07T04:38:01.297Z",
+  "sources": {
+    "fujiang-upstream": {
+      "digest": "d92f6695749721a9",
+      "count": 319,
+      "bytes": 5999472,
+      "at": "2026-12-07T04:30:21.074Z",
+      "files": {
+        ".claude-plugin/plugin.json": {
+          "sha": "85c6794c4f32a5b9",
+          "size": 874
+        },
+        ".mcp.json": {
+          "sha": "ee070034d55a9007",
+          "size": 237
+        },
+        "AGENTS.md": {
+          "sha": "4129f3b1148001bd",
+          "size": 9202
+        },
+        "HARNESS_PLUGIN.md": {
+          "sha": "83d41206a20cd84b",
+          "size": 26978
+        },
+        "README.md": {
+          "sha": "586867a7e85174cb",
+          "size": 52346
+        },
+        "THIRD_PARTY_NOTICES.txt": {
+          "sha": "ebe751e9d12e2064",
+          "size": 10068
+        },
+        "adapters/ghidra/README.md": {
+          "sha": "e4cd57bd94c9e367",
+          "size": 10499
+        },
+        "adapters/ghidra/jpype-patch/NOTICE.txt": {
+          "sha": "0f5c08a530626135",
+          "size": 1083
+        },
+        "adapters/ghidra/jpype-patch/README.md": {
+          "sha": "45a006f5b38a4119",
+          "size": 2452
+        },
+        "adapters/ghidra/local-project-path/NOTICE.txt": {
+          "sha": "f56955f68d39f352",
+          "size": 680
+        },
+        "adapters/ghidra/local-project-path/README.md": {
+          "sha": "8e14c194d57c2170",
+          "size": 2365
+        },
+        "adapters/ghidra/native-core/CMakeLists.txt": {
+          "sha": "41d9d2caafdb7290",
+          "size": 4710
+        },
+        "adapters/ghidra/native-core/README.md": {
+          "sha": "609393a1f1ba560f",
+          "size": 3077
+        },
+        "adapters/ghidra/projection-java/manifest.json": {
+          "sha": "4f066955689c6d98",
+          "size": 68004
+        },
+        "adapters/ghidra/runtime.json": {
+          "sha": "a1cdfd678266bb16",
+          "size": 260
+        },
+        "adapters/kernel/native-core/CMakeLists.txt": {
+          "sha": "d25fcc895e4e84ff",
+          "size": 4510
+        },
+        "adapters/kernel/native/Ghidra-LICENSE.txt": {
+          "sha": "1eb85fc97224598d",
+          "size": 11558
+        },
+        "adapters/kernel/native/build-proof.json": {
+          "sha": "a652adaaea068832",
+          "size": 14918
+        },
+        "adapters/kernel/native/zlib-README.txt": {
+          "sha": "b2a886423a98f47d",
+          "size": 578
+        },
+        "adapters/vmci/native/build-proof.json": {
+          "sha": "7bd3bd7aa110a9cb",
+          "size": 386
+        },
+        "adapters/x64dbg/README.md": {
+          "sha": "78f49c1eaa1acffd",
+          "size": 5491
+        },
+        "adapters/x64dbg/licenses/GleeBug-LICENSE.txt": {
+          "sha": "0c633c5f99640787",
+          "size": 1092
+        },
+        "adapters/x64dbg/licenses/Jansson-LICENSE.txt": {
+          "sha": "0c49df81b2498ca7",
+          "size": 1100
+        },
+        "adapters/x64dbg/licenses/NOTICE.txt": {
+          "sha": "768ef5a75c81553f",
+          "size": 2461
+        },
+        "adapters/x64dbg/licenses/Qt-GPL-3.0.txt": {
+          "sha": "0b383d5a63da644f",
+          "size": 35821
+        },
+        "adapters/x64dbg/licenses/Qt-LGPL-3.0.txt": {
+          "sha": "ea7d049c7705dc13",
+          "size": 7816
+        },
+        "adapters/x64dbg/licenses/TitanEngine-LICENSE.txt": {
+          "sha": "ea7d049c7705dc13",
+          "size": 7816
+        },
+        "adapters/x64dbg/licenses/XEDParse-LICENSE.txt": {
+          "sha": "ea7d049c7705dc13",
+          "size": 7816
+        },
+        "adapters/x64dbg/licenses/Zydis-LICENSE.txt": {
+          "sha": "77f4584207ed4f10",
+          "size": 1145
+        },
+        "adapters/x64dbg/licenses/asmjit-LICENSE.txt": {
+          "sha": "4cdf0c8f4ab8d54a",
+          "size": 875
+        },
+        "adapters/x64dbg/licenses/asmtk-LICENSE.txt": {
+          "sha": "ebecad7fd60b608c",
+          "size": 943
+        },
+        "adapters/x64dbg/licenses/license-sources.json": {
+          "sha": "79472e7dff0ab86c",
+          "size": 1577
+        },
+        "adapters/x64dbg/licenses/lz4-LICENSE.txt": {
+          "sha": "9fa1c97892934b38",
+          "size": 1333
+        },
+        "adapters/x64dbg/licenses/x64dbg-LICENSE.txt": {
+          "sha": "1791b618e0aab831",
+          "size": 36298
+        },
+        "adapters/x64dbg/licenses/x64dbg-dependencies.md": {
+          "sha": "fee8060e66c2b814",
+          "size": 1149
+        },
+        "adapters/x64dbg/native/build-proof.json": {
+          "sha": "91e74c1d43d63b3d",
+          "size": 2623
+        },
+        "adapters/x64dbg/native/sha256.json": {
+          "sha": "d039696257808bfa",
+          "size": 194
+        },
+        "adapters/x64dbg/requirements.txt": {
+          "sha": "6024dd5d4b98e233",
+          "size": 188
+        },
+        "agents/ig5-reverser.md": {
+          "sha": "9f36f843cd224675",
+          "size": 1318
+        },
+        "archive/history/AGENTS_FULL_20261024.md": {
+          "sha": "9627252d05bfcb49",
+          "size": 92015
+        },
+        "docs/AGENT_AUTONOMY.md": {
+          "sha": "9d37dc7ab0106960",
+          "size": 2635
+        },
+        "docs/API_TRACE.md": {
+          "sha": "b8b0d119c6582386",
+          "size": 10760
+        },
+        "docs/ARCHITECTURE.md": {
+          "sha": "9f1af9a83ad0207e",
+          "size": 15790
+        },
+        "docs/ARCHITECTURE_BLUEPRINT.md": {
+          "sha": "e9c55f010df853a3",
+          "size": 13962
+        },
+        "docs/AUTODISCOVERY.md": {
+          "sha": "b8214b0e6444d926",
+          "size": 7512
+        },
+        "docs/AUTONOMOUS_REVERSE_ARCHITECTURE.md": {
+          "sha": "b00385b505434fda",
+          "size": 48490
+        },
+        "docs/BITVECTOR_CANDIDATES.md": {
+          "sha": "beaa4f0eadd2d078",
+          "size": 6435
+        },
+        "docs/BITVECTOR_PROVIDER.md": {
+          "sha": "61e4f286d044fffa",
+          "size": 4562
+        },
+        "docs/BUILD.md": {
+          "sha": "e3eda8c97c4c555d",
+          "size": 4365
+        },
+        "docs/CALL_REL0.md": {
+          "sha": "8e19854ca84623dd",
+          "size": 2805
+        },
+        "docs/CAPABILITIES.md": {
+          "sha": "9e71cbd235e31154",
+          "size": 16513
+        },
+        "docs/CAPTURE.md": {
+          "sha": "ecd2b12d6ed180ee",
+          "size": 13453
+        },
+        "docs/CASE_INDEX.md": {
+          "sha": "ce8863f0acd05e57",
+          "size": 5662
+        },
+        "docs/CFF_OVERLAY.md": {
+          "sha": "f42eabe69e6a4c88",
+          "size": 3909
+        },
+        "docs/CFF_STATE.md": {
+          "sha": "f0cdce8865880978",
+          "size": 2246
+        },
+        "docs/CONTEXT200_JOIN.md": {
+          "sha": "0dca1eb275173192",
+          "size": 3430
+        },
+        "docs/CONTEXT208_JOIN.md": {
+          "sha": "7a10e75257647d1e",
+          "size": 3083
+        },
+        "docs/CONTEXT_WRITE_JOIN.md": {
+          "sha": "258dff3e0f762c22",
+          "size": 4697
+        },
+        "docs/CRYPTO_PROTOCOL.md": {
+          "sha": "9116407a7c8307c2",
+          "size": 14395
+        },
+        "docs/DELIVERY_NOTE.md": {
+          "sha": "487fed6e63f473e4",
+          "size": 10431
+        },
+        "docs/DEOBFUSCATION_STATE.md": {
+          "sha": "d267452e9d27a835",
+          "size": 12604
+        },
+        "docs/DEV_STATUS.md": {
+          "sha": "0f587389882daa4a",
+          "size": 2001
+        },
+        "docs/DSH_COMPATIBILITY.md": {
+          "sha": "900f0cf37ebbe4a5",
+          "size": 9792
+        },
+        "docs/ENTRY_CHAIN_DOMAIN.md": {
+          "sha": "95b8767ab0404961",
+          "size": 11445
+        },
+        "docs/EXPERIMENT_PLANNER.md": {
+          "sha": "1f3ba402f8a67f72",
+          "size": 4468
+        },
+        "docs/EXPERIMENT_SHADOW.md": {
+          "sha": "4859f31a6a600d49",
+          "size": 5085
+        },
+        "docs/FUSION_ACCEPTANCE.md": {
+          "sha": "324d0b03a513a78b",
+          "size": 2891
+        },
+        "docs/FUSION_FOUNDATION.md": {
+          "sha": "469a817dc62b58b6",
+          "size": 4725
+        },
+        "docs/FUSION_UI.md": {
+          "sha": "6bd49c6e9251ea1b",
+          "size": 2115
+        },
+        "docs/GUEST_DEBUG.md": {
+          "sha": "1ec6c9aa9f168120",
+          "size": 10804
+        },
+        "docs/HANDLER208_RELOCATION.md": {
+          "sha": "19f0ce6372b6bda0",
+          "size": 3658
+        },
+        "docs/INTERNAL_COMPOSITION.md": {
+          "sha": "844f381e87576f3e",
+          "size": 4663
+        },
+        "docs/INVESTIGATION_UPGRADE.md": {
+          "sha": "bee1710da81ac8f2",
+          "size": 5883
+        },
+        "docs/INVESTIGATION_WORKFLOW.md": {
+          "sha": "eca7e252162c4291",
+          "size": 7009
+        },
+        "docs/JAVA_PROJECTION.md": {
+          "sha": "ee36a1944630a7a3",
+          "size": 4760
+        },
+        "docs/KNOWLEDGE_RESEARCH.md": {
+          "sha": "b8af7be4fef1e35c",
+          "size": 6262
+        },
+        "docs/LCM_MEMORY.md": {
+          "sha": "9d04d5bafe9b98cd",
+          "size": 8881
+        },
+        "docs/LCM_THEORY.md": {
+          "sha": "6c4d11ad7a9a88b1",
+          "size": 7373
+        },
+        "docs/LIFTER.md": {
+          "sha": "eb8d29cdfa4f0d5d",
+          "size": 11270
+        },
+        "docs/LIMITATIONS.md": {
+          "sha": "c107b1fdcf2c2ba4",
+          "size": 12075
+        },
+        "docs/M3_M4_CAPABILITY_MATRIX.md": {
+          "sha": "e527c5bac17b5dd7",
+          "size": 7449
+        },
+        "docs/MACOS_RUNTIME.md": {
+          "sha": "983e42bc023f7710",
+          "size": 7687
+        },
+        "docs/METHOD_APPLICABILITY.md": {
+          "sha": "aabfbb8160c9b82f",
+          "size": 4730
+        },
+        "docs/MOBILE.md": {
+          "sha": "185b457804021086",
+          "size": 2846
+        },
+        "docs/MODERN_PROTECTION_CORPUS.md": {
+          "sha": "db0de985910f09ce",
+          "size": 22298
+        },
+        "docs/MODULE_MAP.md": {
+          "sha": "6f6dddae2b1f6772",
+          "size": 7576
+        },
+        "docs/NATIVE_STORE_EVENTS.md": {
+          "sha": "8f37c57bc01b2f85",
+          "size": 4381
+        },
+        "docs/OPAQUE_COMPOSITION.md": {
+          "sha": "0e4ed3a8d399dc00",
+          "size": 4711
+        },
+        "docs/OPAQUE_PROJECTION.md": {
+          "sha": "62f5c05ff4ceac2a",
+          "size": 4731
+        },
+        "docs/OPAQUE_STATUS_COMPOSITION.md": {
+          "sha": "b358581d2a7c87f9",
+          "size": 4961
+        },
+        "docs/OPAQUE_STATUS_PROJECTION.md": {
+          "sha": "c1348393d039f002",
+          "size": 5303
+        },
+        "docs/PATH_DISCOVERY.md": {
+          "sha": "a7e8ba37aa5a0727",
+          "size": 4145
+        },
+        "docs/PROTECTION_CAPABILITY_MATRIX.md": {
+          "sha": "b10842a8eca1fe19",
+          "size": 8836
+        },
+        "docs/PROTECTION_CORPUS.md": {
+          "sha": "02af692138a2bdd3",
+          "size": 5237
+        },
+        "docs/RELEASE_1.1.0.md": {
+          "sha": "85ac90bdbef424c3",
+          "size": 3225
+        },
+        "docs/RELEASE_1.2.0.md": {
+          "sha": "08dbd4b9b9e1b3f2",
+          "size": 3154
+        },
+        "docs/RELEASE_1.3.0.md": {
+          "sha": "8a422be2e5aae94c",
+          "size": 1739
+        },
+        "docs/RELEASE_1.4.0.md": {
+          "sha": "a8e7b5f813c4092d",
+          "size": 3994
+        },
+        "docs/RELEASE_1.6.0.md": {
+          "sha": "a78699b451a74ed2",
+          "size": 4725
+        },
+        "docs/REMEDIATION.md": {
+          "sha": "f6671a24708163c9",
+          "size": 4626
+        },
+        "docs/RESEARCH_DISCOVERY.md": {
+          "sha": "0d75e42ec712d3ab",
+          "size": 2264
+        },
+        "docs/RESEARCH_PROPERTIES.md": {
+          "sha": "7a658cebf7b9210b",
+          "size": 5205
+        },
+        "docs/RESEARCH_STATE.md": {
+          "sha": "77bc78571a7d4af9",
+          "size": 7670
+        },
+        "docs/RESEARCH_V2.md": {
+          "sha": "797921bc1c0e7f21",
+          "size": 9980
+        },
+        "docs/RESEARCH_VERIFICATION.md": {
+          "sha": "07e93dc0abf982ae",
+          "size": 6956
+        },
+        "docs/REVERSE_WORKFLOW_SOURCE_REVIEW.md": {
+          "sha": "0e21bc31dd05e369",
+          "size": 12038
+        },
+        "docs/RULE_MATCHING.md": {
+          "sha": "10920032cb64033f",
+          "size": 9292
+        },
+        "docs/SCRIPT_API.md": {
+          "sha": "31e97826b9ebc831",
+          "size": 10842
+        },
+        "docs/SCYLLAHIDE.md": {
+          "sha": "70bb9799f8ac18f2",
+          "size": 3179
+        },
+        "docs/SELF_CONTAINED_KERNEL.md": {
+          "sha": "dd17735b3b5cb0d8",
+          "size": 8000
+        },
+        "docs/STATE_COMPOSITION.md": {
+          "sha": "758aae0b6665a681",
+          "size": 11753
+        },
+        "docs/STATE_PROJECTION.md": {
+          "sha": "d3b67969cad68d85",
+          "size": 17066
+        },
+        "docs/SUBAGENT_WORKFLOW.md": {
+          "sha": "6c3493a9d92a3a2d",
+          "size": 6666
+        },
+        "docs/TOOL_SURFACE.md": {
+          "sha": "3020bc7327740223",
+          "size": 4237
+        },
+        "docs/TRACE_RECOVERY.md": {
+          "sha": "2c262ed2b3487a4b",
+          "size": 30698
+        },
+        "docs/TRAFFIC_CORRELATION.md": {
+          "sha": "321ad4b9f5b0f4b7",
+          "size": 6529
+        },
+        "docs/TRANSITION_CHAIN.md": {
+          "sha": "4ad7a614fffe1a8f",
+          "size": 3478
+        },
+        "docs/UXR_BASELINE.md": {
+          "sha": "1a4534dc5716923d",
+          "size": 5617
+        },
+        "docs/UXR_USAGE.md": {
+          "sha": "6202abba12367e3a",
+          "size": 6430
+        },
+        "docs/VMP38_RESEARCH.md": {
+          "sha": "807939a2f70e5278",
+          "size": 2588
+        },
+        "docs/VM_ADDRESS_ROLES.md": {
+          "sha": "2d7427c50c8ab850",
+          "size": 3444
+        },
+        "docs/VM_CONTEXT_MODEL.md": {
+          "sha": "11f32274d744056e",
+          "size": 2160
+        },
+        "docs/VM_FETCH_FLOW.md": {
+          "sha": "ed07ec141b122e68",
+          "size": 19052
+        },
+        "docs/VM_INSTANCES.md": {
+          "sha": "ff3d7438e9b211fa",
+          "size": 1756
+        },
+        "docs/VM_MODEL_RESEARCH.md": {
+          "sha": "e162cd20a1121979",
+          "size": 3253
+        },
+        "docs/VM_OBSERVATIONS.md": {
+          "sha": "367b5f1f2a9fabc5",
+          "size": 3168
+        },
+        "docs/VM_PHASE_MODEL.md": {
+          "sha": "9ddf486959874bd6",
+          "size": 9986
+        },
+        "docs/VM_RECOVERY_FRAMEWORK.md": {
+          "sha": "72b50d85f0dbfbe9",
+          "size": 28804
+        },
+        "docs/VM_RESEARCH_PROGRESSION.md": {
+          "sha": "148d03ad23734eae",
+          "size": 13151
+        },
+        "docs/XDEC_INTEGRATION_CONTRACT.md": {
+          "sha": "4b8201808f730f0c",
+          "size": 6010
+        },
+        "docs/release-1.2.0/assets.json": {
+          "sha": "29d19834b02e467b",
+          "size": 3373381
+        },
+        "docs/release-1.2.0/syntax.json": {
+          "sha": "1251fae6d2718308",
+          "size": 129
+        },
+        "docs/review/ARCHITECTURE_REVIEW_20261024.md": {
+          "sha": "575dd7ca61e6498a",
+          "size": 8670
+        },
+        "docs/review/REVIEW_CHECKLIST.md": {
+          "sha": "5ad4cf18aac5a713",
+          "size": 22213
+        },
+        "docs/review/ledger.json": {
+          "sha": "1a3ead83938c9dcb",
+          "size": 40565
+        },
+        "docs/review/review-20261024/FIXES.md": {
+          "sha": "427a1d3e8428cf59",
+          "size": 5672
+        },
+        "docs/review/review-20261024/LEGACY_LOCK_RECOVERY.md": {
+          "sha": "98f842bc829644e4",
+          "size": 1521
+        },
+        "docs/review/review-20261024/REPORT.md": {
+          "sha": "8cc39af44b89b1d7",
+          "size": 18662
+        },
+        "docs/review/review-20261024/RE_REVIEW.md": {
+          "sha": "37698f0d024f2915",
+          "size": 6516
+        },
+        "docs/review/review-20261024/coverage.json": {
+          "sha": "09f62c34bf930de9",
+          "size": 11099
+        },
+        "docs/review/review-20261024/node-evidence.json": {
+          "sha": "53974a640a91a70a",
+          "size": 698
+        },
+        "docs/review/review-20261024/python-evidence.json": {
+          "sha": "aa33733c0d270889",
+          "size": 1782
+        },
+        "docs/review/review-20261024/recheck/desktop-final.json": {
+          "sha": "11ab300bcfd75a62",
+          "size": 158
+        },
+        "docs/review/review-20261024/recheck/desktop-start.json": {
+          "sha": "3f32319f9ffe5f20",
+          "size": 3148
+        },
+        "docs/review/review-20261024/recheck/five-file-hashes.json": {
+          "sha": "d04fbd2ff8e6505b",
+          "size": 2421
+        },
+        "docs/review/review-20261024/recheck/host-version.json": {
+          "sha": "f641b742ff16b536",
+          "size": 3889
+        },
+        "docs/review/review-20261024/recheck/smoke-verification.json": {
+          "sha": "f69991bd5a059c48",
+          "size": 605
+        },
+        "docs/review/review-20261024/source-snapshot.json": {
+          "sha": "a1487f9554b50951",
+          "size": 5460
+        },
+        "docs/review/review-20261024/source-verification.json": {
+          "sha": "58adf0e7ec0d9979",
+          "size": 11070
+        },
+        "docs/review/review-20261026/CONTRACTS.md": {
+          "sha": "6d2a2729f7024f80",
+          "size": 3077
+        },
+        "docs/review/review-20261026/DELEGATED_ACCEPTANCE.md": {
+          "sha": "8124c56e5ad3e83a",
+          "size": 6411
+        },
+        "docs/review/review-20261026/R8_R9_PLAN.md": {
+          "sha": "efa0fa632f1b44c7",
+          "size": 3979
+        },
+        "docs/review/review-20261026/REVIEW.md": {
+          "sha": "84d93631e61a3da6",
+          "size": 5608
+        },
+        "docs/review/review-20261026/VERSION_1.3.0_REVIEW.md": {
+          "sha": "cb3c1bfb85d0a43e",
+          "size": 1862
+        },
+        "docs/review/review-20261026/contract-decisions.json": {
+          "sha": "ce79fb6c4bfefbcc",
+          "size": 6192
+        },
+        "docs/review/review-20261026/delegated-checks.json": {
+          "sha": "9b30cec8fa3354d9",
+          "size": 4228
+        },
+        "docs/review/review-20261026/delegated-coverage.json": {
+          "sha": "7c71281b72def50c",
+          "size": 29849
+        },
+        "docs/review/review-20261026/version-1.3.0-coverage.json": {
+          "sha": "244fc609f93762be",
+          "size": 1034
+        },
+        "docs/review/review-20261122/DELEGATED_ACCEPTANCE.md": {
+          "sha": "23df97e7c41e5e70",
+          "size": 4538
+        },
+        "docs/review/review-20261122/REVIEW_BRIEF.md": {
+          "sha": "6468ece49c8d2de8",
+          "size": 5282
+        },
+        "docs/review/review-20261122/delegated-coverage.json": {
+          "sha": "99548cd150461dfb",
+          "size": 3206
+        },
+        "docs/schemas/verification-result-v2.schema.json": {
+          "sha": "d35cd5c59f4ad888",
+          "size": 11475
+        },
+        "docs/uxr/CONTINUATION-20261023.md": {
+          "sha": "d0a2c09da0ef064a",
+          "size": 6299
+        },
+        "docs/uxr/FINAL-ACCEPTANCE-20261024.md": {
+          "sha": "a74ac6c60ae786c8",
+          "size": 5988
+        },
+        "docs/uxr/UXR-00-HANDOFF.md": {
+          "sha": "109d5c0e818d773c",
+          "size": 1269
+        },
+        "docs/uxr/UXR-01-HANDOFF.md": {
+          "sha": "4f1962ad70a1ff5c",
+          "size": 1716
+        },
+        "docs/uxr/UXR-02-HANDOFF.md": {
+          "sha": "6f9800a43128ae6d",
+          "size": 1603
+        },
+        "docs/uxr/UXR-03-HANDOFF.md": {
+          "sha": "639a6bc41e343cd0",
+          "size": 1401
+        },
+        "docs/uxr/UXR-04-HANDOFF.md": {
+          "sha": "ca7990c9bba43c30",
+          "size": 1675
+        },
+        "docs/uxr/UXR-05-HANDOFF.md": {
+          "sha": "49a61065b09354f6",
+          "size": 1507
+        },
+        "docs/uxr/UXR-06-HANDOFF.md": {
+          "sha": "5e0ca9aa86791899",
+          "size": 1710
+        },
+        "docs/uxr/UXR-07-HANDOFF.md": {
+          "sha": "04ce8cdc3454b8be",
+          "size": 5407
+        },
+        "docs/uxr/baseline/fixtures.json": {
+          "sha": "6f5c8acb7a6a78f5",
+          "size": 6468
+        },
+        "docs/uxr/baseline/tools.json": {
+          "sha": "a1515f74ad747982",
+          "size": 186957
+        },
+        "docs/uxr/baseline/workspace.json": {
+          "sha": "c9a1687330dec86d",
+          "size": 25892
+        },
+        "docs/uxr/completion-syntax.json": {
+          "sha": "726defc85ddbf2d9",
+          "size": 129
+        },
+        "docs/uxr/continuation-acceptance.json": {
+          "sha": "6839e33d280760a3",
+          "size": 2216
+        },
+        "docs/uxr/continuation-syntax.json": {
+          "sha": "ca9ecf07533dc47f",
+          "size": 129
+        },
+        "docs/uxr/final-syntax.json": {
+          "sha": "e5dfaaf5af622cd8",
+          "size": 175
+        },
+        "docs/uxr/host-recovery-audit.json": {
+          "sha": "9346d8faa79f8ae4",
+          "size": 3889
+        },
+        "docs/uxr/live-host.json": {
+          "sha": "2afd7afcf1585fc8",
+          "size": 891
+        },
+        "docs/uxr/problems.json": {
+          "sha": "24ddf0d4f244d97c",
+          "size": 2262
+        },
+        "docs/uxr/release-syntax.json": {
+          "sha": "71c9a086f28fb052",
+          "size": 175
+        },
+        "docs/uxr/source-manifest.json": {
+          "sha": "0ee5dee24cb6474c",
+          "size": 3713
+        },
+        "docs/uxr/syntax.json": {
+          "sha": "4e2027d536193f7a",
+          "size": 175
+        },
+        "hosts/antigravity/README.md": {
+          "sha": "3cbedb3bfd0b3f01",
+          "size": 3841
+        },
+        "hosts/antigravity/agents/ig5-reverser.md": {
+          "sha": "e2ee0f57a8327fb9",
+          "size": 1688
+        },
+        "hosts/antigravity/plugin.json": {
+          "sha": "da434e25cd779bb3",
+          "size": 1028
+        },
+        "hosts/antigravity/rules/AGENTS.md": {
+          "sha": "737b1a036ed96d3a",
+          "size": 3124
+        },
+        "hosts/antigravity/sidecars/ig5_panel/package.json": {
+          "sha": "b6e872c97cfd34a3",
+          "size": 185
+        },
+        "hosts/antigravity/sidecars/ig5_panel/sidecar.json": {
+          "sha": "5760695d1291c443",
+          "size": 740
+        },
+        "hosts/antigravity/skills/ig5/SKILL.md": {
+          "sha": "6126af7f49e3c8a0",
+          "size": 2302
+        },
+        "llms.txt": {
+          "sha": "569271dbb8252023",
+          "size": 6958
+        },
+        "package.json": {
+          "sha": "a612d0833d072364",
+          "size": 19089
+        },
+        "scripts/distribution.json": {
+          "sha": "718abba6307e4d0e",
+          "size": 1225
+        },
+        "scripts/evals/README.md": {
+          "sha": "c4519a315b43723a",
+          "size": 2538
+        },
+        "scripts/evals/assets/data-01.json": {
+          "sha": "0649a387b762c443",
+          "size": 61
+        },
+        "scripts/evals/assets/data-02.json": {
+          "sha": "476ab225f7b6d080",
+          "size": 57
+        },
+        "scripts/evals/assets/data-03.json": {
+          "sha": "0649a387b762c443",
+          "size": 61
+        },
+        "scripts/evals/assets/data-04.json": {
+          "sha": "476ab225f7b6d080",
+          "size": 57
+        },
+        "scripts/evals/assets/data-05.json": {
+          "sha": "0649a387b762c443",
+          "size": 61
+        },
+        "scripts/evals/assets/dynamic-01.json": {
+          "sha": "73dae73506afdf4d",
+          "size": 110
+        },
+        "scripts/evals/assets/dynamic-02.json": {
+          "sha": "f83e6733f91c720e",
+          "size": 110
+        },
+        "scripts/evals/assets/dynamic-03.json": {
+          "sha": "e7d4c29559ba8395",
+          "size": 110
+        },
+        "scripts/evals/assets/dynamic-04.json": {
+          "sha": "36a2eb5f8a3d1774",
+          "size": 110
+        },
+        "scripts/evals/assets/dynamic-05.json": {
+          "sha": "4449c74a0c574b28",
+          "size": 110
+        },
+        "scripts/evals/assets/static-01.json": {
+          "sha": "ad5e810e9b7bd716",
+          "size": 116
+        },
+        "scripts/evals/assets/static-02.json": {
+          "sha": "48749c296d651efa",
+          "size": 116
+        },
+        "scripts/evals/assets/static-03.json": {
+          "sha": "483d2518698a124e",
+          "size": 116
+        },
+        "scripts/evals/assets/static-04.json": {
+          "sha": "6e7da7aa6020e843",
+          "size": 116
+        },
+        "scripts/evals/assets/static-05.json": {
+          "sha": "ce33745d25b9a83d",
+          "size": 116
+        },
+        "scripts/evals/assets/targets.freeze.json": {
+          "sha": "2e27a4f22b208eae",
+          "size": 9852
+        },
+        "scripts/evals/assets/vm-01.json": {
+          "sha": "9a4dc1ccad5ae478",
+          "size": 113
+        },
+        "scripts/evals/assets/vm-02.json": {
+          "sha": "22806c3889f979f3",
+          "size": 113
+        },
+        "scripts/evals/assets/vm-03.json": {
+          "sha": "d9077bd12a48a54b",
+          "size": 113
+        },
+        "scripts/evals/assets/vm-04.json": {
+          "sha": "0583fbe375fc4f68",
+          "size": 113
+        },
+        "scripts/evals/assets/vm-05.json": {
+          "sha": "e44951fb6f69abe2",
+          "size": 113
+        },
+        "scripts/evals/cases/data-01.json": {
+          "sha": "5b940fb67d159c2e",
+          "size": 1305
+        },
+        "scripts/evals/cases/data-02.json": {
+          "sha": "80b558ea4082818a",
+          "size": 1314
+        },
+        "scripts/evals/cases/data-03.json": {
+          "sha": "510edb9c421c35e8",
+          "size": 1314
+        },
+        "scripts/evals/cases/data-04.json": {
+          "sha": "2d5badbbfefc8371",
+          "size": 1310
+        },
+        "scripts/evals/cases/data-05.json": {
+          "sha": "62a51da3dcd86e67",
+          "size": 1316
+        },
+        "scripts/evals/cases/dynamic-01.json": {
+          "sha": "7971ada9867cf899",
+          "size": 1938
+        },
+        "scripts/evals/cases/dynamic-02.json": {
+          "sha": "a8e78362440c81b5",
+          "size": 1941
+        },
+        "scripts/evals/cases/dynamic-03.json": {
+          "sha": "d009abf8c768097c",
+          "size": 1956
+        },
+        "scripts/evals/cases/dynamic-04.json": {
+          "sha": "8c69ab517df5a779",
+          "size": 1940
+        },
+        "scripts/evals/cases/dynamic-05.json": {
+          "sha": "903e537b4cb3a306",
+          "size": 1946
+        },
+        "scripts/evals/cases/static-01.json": {
+          "sha": "e4c757fcf2c66b4b",
+          "size": 1865
+        },
+        "scripts/evals/cases/static-02.json": {
+          "sha": "00ba9af3c138689c",
+          "size": 1862
+        },
+        "scripts/evals/cases/static-03.json": {
+          "sha": "9315eecad5283f58",
+          "size": 1856
+        },
+        "scripts/evals/cases/static-04.json": {
+          "sha": "2af6a8e0768a8512",
+          "size": 1861
+        },
+        "scripts/evals/cases/static-05.json": {
+          "sha": "679016ed7ab502ec",
+          "size": 1855
+        },
+        "scripts/evals/cases/vm-01.json": {
+          "sha": "820ca51a2749203a",
+          "size": 1893
+        },
+        "scripts/evals/cases/vm-02.json": {
+          "sha": "63e2281e50311ad9",
+          "size": 1896
+        },
+        "scripts/evals/cases/vm-03.json": {
+          "sha": "e853c70bb2f08a13",
+          "size": 1896
+        },
+        "scripts/evals/cases/vm-04.json": {
+          "sha": "8f6295df77f89aa3",
+          "size": 1901
+        },
+        "scripts/evals/cases/vm-05.json": {
+          "sha": "9f76207ddfc160e5",
+          "size": 1916
+        },
+        "scripts/evals/semantic_discovery/README.md": {
+          "sha": "f250dc4b0b1fbb62",
+          "size": 1936
+        },
+        "scripts/fixtures/method-public-v2/CURRENT.json": {
+          "sha": "1385381b6d45dbd3",
+          "size": 197
+        },
+        "scripts/fixtures/method-public-v2/chunks/0c78eacac1f4705cd7657eec81cb42a84b260feaf8d3e7358bc5160615ea50e3.txt": {
+          "sha": "704caa83e79628b9",
+          "size": 3284
+        },
+        "scripts/fixtures/method-public-v2/chunks/2d35ceda1de074fcca29e75a5ef485f985bcd87b1f1c856d0f23a975303c7d44.txt": {
+          "sha": "9c372e22f2485afe",
+          "size": 3221
+        },
+        "scripts/fixtures/method-public-v2/chunks/48afc365cf63604d40218b1de0f17e25d1ea2d72d287dc83f2aa14255d01651c.txt": {
+          "sha": "5d7f73074913ce3f",
+          "size": 3322
+        },
+        "scripts/fixtures/method-public-v2/chunks/8bc8f30a54acb1396721194689f48880e7dee27c97b974f51c6e0132b750b25d.txt": {
+          "sha": "f273f154edaec026",
+          "size": 3204
+        },
+        "scripts/fixtures/method-public-v2/chunks/955601225708427ded60d8effde6d0db4247fd0a34ca8842e03b667497fdf8d5.txt": {
+          "sha": "f9695306ab706cfb",
+          "size": 3128
+        },
+        "scripts/fixtures/method-public-v2/chunks/9c722ff84aaefb94908a56fd993e11f90b8f9e7d6b56563db63dd63e5acd57e3.txt": {
+          "sha": "7435c2b72bb39914",
+          "size": 3200
+        },
+        "scripts/fixtures/method-public-v2/chunks/a9b9f9674ebe5288ec756f3c17f9178c3337ca5a936a1018362bd8e422b2494d.txt": {
+          "sha": "c72b4ff09bfa414e",
+          "size": 3278
+        },
+        "scripts/fixtures/method-public-v2/chunks/bf700c023e2d93c7a49ec772b4bbf6a34eaf86a04f8d00bae05156ffc061b235.txt": {
+          "sha": "1e26c299e90ff65a",
+          "size": 3297
+        },
+        "scripts/fixtures/method-public-v2/chunks/c7605f178a249f8a379c050476e0510572ff1a63cd126e5c5764945720abef9d.txt": {
+          "sha": "37a3f84c08f4974b",
+          "size": 3336
+        },
+        "scripts/fixtures/method-public-v2/chunks/d1286ccfe3a68461b9928dea4fed3149014c8901bee63f1276ceafa5e6654dd6.txt": {
+          "sha": "a445ec891d9a63fa",
+          "size": 3373
+        },
+        "scripts/fixtures/method-public-v2/generations/65681df30d953f14e4c8de1105f8b5916fbac0fc00d879ff038d207d9739be07.json": {
+          "sha": "65681df30d953f14",
+          "size": 21621
+        },
+        "scripts/fixtures/method-public-v2/records/05c511b4045da9dbf7976123d813ad989851a37ca00a6d0851e02c5538482edb.json": {
+          "sha": "05c511b4045da9db",
+          "size": 5231
+        },
+        "scripts/fixtures/method-public-v2/records/07e72276676819b4b9411d10ddaf78b1941ef2d0f9f7409149aa3a99ec1fb44d.json": {
+          "sha": "07e72276676819b4",
+          "size": 5175
+        },
+        "scripts/fixtures/method-public-v2/records/10c29afede43752f86ced207105c40854629f55b0500bb5fe55db852f6e5ce02.json": {
+          "sha": "10c29afede43752f",
+          "size": 5244
+        },
+        "scripts/fixtures/method-public-v2/records/1c168079e1465243bff3e37bbf836e9d242cb68cb4e17b4568a2ed45e4e2c0b4.json": {
+          "sha": "1c168079e1465243",
+          "size": 5161
+        },
+        "scripts/fixtures/method-public-v2/records/2a3e6daef471b12a6e9db59da9ced931775809d660c03029b3d9a905d3446b3e.json": {
+          "sha": "2a3e6daef471b12a",
+          "size": 5296
+        },
+        "scripts/fixtures/method-public-v2/records/5fbfbc1108f8f615072cbedd7b6d58d4a62af7dfad70eb1baa6005010bbcc46d.json": {
+          "sha": "5fbfbc1108f8f615",
+          "size": 5172
+        },
+        "scripts/fixtures/method-public-v2/records/6921a449f0ab3ace831528fcde3a9996d1d4cee0f9add0b182bcca1f5ba630c8.json": {
+          "sha": "6921a449f0ab3ace",
+          "size": 5160
+        },
+        "scripts/fixtures/method-public-v2/records/8623079a74ef5d53519872205f1414ef54c279eafff7dd6ef555a22538fceabb.json": {
+          "sha": "8623079a74ef5d53",
+          "size": 5111
+        },
+        "scripts/fixtures/method-public-v2/records/ab61556c938e002a666362dfe6ee15fb0356cf02727edce01364896b6a0e81e3.json": {
+          "sha": "ab61556c938e002a",
+          "size": 5290
+        },
+        "scripts/fixtures/method-public-v2/records/f1d73dba6ddf6fc027b9f1a73ba7c74ccf0e0147e3ea21744ebd1825d55044ee.json": {
+          "sha": "f1d73dba6ddf6fc0",
+          "size": 5196
+        },
+        "scripts/fixtures/modern_corpus.json": {
+          "sha": "adc1d3be723f8bc5",
+          "size": 223721
+        },
+        "scripts/fixtures/projection_bsf_cases.json": {
+          "sha": "828b0bacf8e0daf9",
+          "size": 6815
+        },
+        "scripts/fixtures/projection_bsr_cases.json": {
+          "sha": "9ff6a3f6693bda6e",
+          "size": 6063
+        },
+        "scripts/fixtures/projection_bswap_cases.json": {
+          "sha": "d2eeb8f36c292a61",
+          "size": 12454
+        },
+        "scripts/fixtures/projection_guarded_cases.json": {
+          "sha": "19795dcd44b8c027",
+          "size": 11976
+        },
+        "scripts/fixtures/projection_opaque.json": {
+          "sha": "064f908645535636",
+          "size": 32248
+        },
+        "scripts/fixtures/projection_status.json": {
+          "sha": "09b9c27f08a92525",
+          "size": 4530
+        },
+        "scripts/fixtures/projection_status_barriers.json": {
+          "sha": "48e4a02a1db43a7c",
+          "size": 35966
+        },
+        "scripts/fixtures/protection_capability_matrix.json": {
+          "sha": "415af0152360a37b",
+          "size": 16414
+        },
+        "scripts/fixtures/protection_corpus.json": {
+          "sha": "ab3ad41fcace0a87",
+          "size": 90151
+        },
+        "scripts/fixtures/research_import_sources.json": {
+          "sha": "b4f5323f73ee0e85",
+          "size": 3526
+        },
+        "scripts/fixtures/vm_recovery_case.example.json": {
+          "sha": "df6ef90c72131dcd",
+          "size": 521
+        },
+        "scripts/fixtures/vmp_samples.json": {
+          "sha": "db8c03ef43786da0",
+          "size": 3321
+        },
+        "scripts/fixtures/vmp_traces.json": {
+          "sha": "6b2c6f7d13688c61",
+          "size": 916
+        },
+        "skills/ig5-crypto/SKILL.md": {
+          "sha": "e501d2c9b43c9385",
+          "size": 6542
+        },
+        "skills/ig5-debug-live/SKILL.md": {
+          "sha": "c2a5cc5c46ae22eb",
+          "size": 4826
+        },
+        "skills/ig5-deep-dive/SKILL.md": {
+          "sha": "5edd997a94231ccd",
+          "size": 8058
+        },
+        "skills/ig5-diff/SKILL.md": {
+          "sha": "7ffe83a8a6f478ed",
+          "size": 3948
+        },
+        "skills/ig5-patch-and-sign/SKILL.md": {
+          "sha": "d0b7df7b81b62d97",
+          "size": 4366
+        },
+        "skills/ig5-protocol/SKILL.md": {
+          "sha": "61d357e3c0f66468",
+          "size": 11368
+        },
+        "skills/ig5-reverse-agent/SKILL.md": {
+          "sha": "3094a4a901437916",
+          "size": 10007
+        },
+        "skills/ig5-reverse-agent/references/evidence.md": {
+          "sha": "21f04e43dd8063f2",
+          "size": 4038
+        },
+        "skills/ig5-reverse-agent/references/handler-semantics.md": {
+          "sha": "d5847a411de4215c",
+          "size": 20108
+        },
+        "skills/ig5-reverse-agent/references/research-evaluation.md": {
+          "sha": "77734668d4933649",
+          "size": 5663
+        },
+        "skills/ig5-reverse-agent/references/strategy.md": {
+          "sha": "a09dd990db9aacd1",
+          "size": 10256
+        },
+        "skills/ig5-reverse-agent/references/unpacking.md": {
+          "sha": "13ad578548010936",
+          "size": 5142
+        },
+        "skills/ig5-triage/SKILL.md": {
+          "sha": "b1522fa58d2aa525",
+          "size": 3808
+        },
+        "third_party/lcm/PROVENANCE.json": {
+          "sha": "5a0aff126e621c67",
+          "size": 15422
+        },
+        "third_party/lcm/build-package-lock.json": {
+          "sha": "65187cd949d78a15",
+          "size": 15339
+        },
+        "third_party/lcm/build-package.json": {
+          "sha": "51c3e9c85a0ffeae",
+          "size": 106
+        },
+        "third_party/scyllahide-licenses/COPYING-diStorm-3.3.3.txt": {
+          "sha": "eeb2e34218ff1944",
+          "size": 1685
+        },
+        "third_party/scyllahide-licenses/NOTICE.txt": {
+          "sha": "4d3e474de90c55c9",
+          "size": 369
+        },
+        "third_party/x64dbg-build/NOTICE.txt": {
+          "sha": "dec6f2bf029eb395",
+          "size": 1430
+        },
+        "third_party/x64dbg-build/README.md": {
+          "sha": "11d65eb9affb7624",
+          "size": 2752
+        },
+        "third_party/x64dbg-build/TitanEngine-LICENSE.txt": {
+          "sha": "ea7d049c7705dc13",
+          "size": 7816
+        },
+        "third_party/x64dbg-build/build-lock.json": {
+          "sha": "c99fce6881b97238",
+          "size": 5019
+        },
+        "third_party/x64dbg-build/x64dbg-LICENSE.txt": {
+          "sha": "1791b618e0aab831",
+          "size": 36298
+        },
+        "tools/ci/gate.json": {
+          "sha": "d7498762eb9980c4",
+          "size": 31930
+        },
+        "tools/ci/module-map.json": {
+          "sha": "455a5795c153847f",
+          "size": 3330
+        },
+        "tools/ci/sample-specific.json": {
+          "sha": "09ad4f7e2dccc4b2",
+          "size": 1126
+        },
+        "vendor/rea/provenance.json": {
+          "sha": "7546e5fcf662c76e",
+          "size": 2024
+        },
+        "worker/requirements-emulation.txt": {
+          "sha": "f8a496755c40cf56",
+          "size": 183
+        },
+        "worker/requirements-trace.txt": {
+          "sha": "499dbe32606b38d1",
+          "size": 193
+        },
+        "worker/trace_vendor/NOTICE.txt": {
+          "sha": "8b3fc6a20ed4b5f4",
+          "size": 1267
+        },
+        "worker/trace_vendor/ig5-manifest.json": {
+          "sha": "65bf673f1c4304cc",
+          "size": 5631
+        },
+        "worker/trace_vendor/licenses/bitwuzla.txt": {
+          "sha": "fbf1904c8fa1b111",
+          "size": 1286
+        },
+        "worker/trace_vendor/licenses/capstone-llvm.txt": {
+          "sha": "dfdca2d7fdbabfd9",
+          "size": 3331
+        },
+        "worker/trace_vendor/licenses/capstone.txt": {
+          "sha": "65e9ed46a59976ed",
+          "size": 1687
+        },
+        "worker/trace_vendor/licenses/gcc-gpl3.txt": {
+          "sha": "8ceb4b9ee5adedde",
+          "size": 35147
+        },
+        "worker/trace_vendor/licenses/gcc-runtime-exception.txt": {
+          "sha": "9d6b43ce4d8de0c8",
+          "size": 3324
+        },
+        "worker/trace_vendor/licenses/llvm.txt": {
+          "sha": "8d85c1057d742e59",
+          "size": 15141
+        },
+        "worker/trace_vendor/licenses/python-windows.txt": {
+          "sha": "e502c6b880ff58d6",
+          "size": 36874
+        },
+        "worker/trace_vendor/licenses/sources.json": {
+          "sha": "c21b1afc6b41930b",
+          "size": 846
+        },
+        "worker/trace_vendor/licenses/z3.txt": {
+          "sha": "e617cad2ab9347e3",
+          "size": 1096
+        },
+        "worker/trace_vendor/triton_library-1.0.0rc4.dist-info/LICENSE.txt": {
+          "sha": "6c4d108e83885754",
+          "size": 11389
+        },
+        "worker/trace_vendor/triton_library-1.0.0rc4.dist-info/top_level.txt": {
+          "sha": "581888672bfa9fd6",
+          "size": 7
+        },
+        "worker/vendor/NOTICE.txt": {
+          "sha": "865f9ceb7b322a12",
+          "size": 1566
+        },
+        "worker/vendor/runtime-subset.json": {
+          "sha": "53e9668a4ab9f4b5",
+          "size": 594
+        },
+        "worker/vendor/unicorn-2.1.4.dist-info/top_level.txt": {
+          "sha": "a4f46e24fab6ce43",
+          "size": 9
+        }
+      },
+      "techniques": [
+        "preauth",
+        "selfcheck",
+        "format-contract",
+        "best-of-n",
+        "quota-outlet"
+      ]
+    },
+    "purge-upstream": {
+      "digest": "742fe277181888fd",
+      "count": 83,
+      "bytes": 0,
+      "at": "2026-12-07T04:38:01.297Z",
+      "files": {
+        "README.md": {
+          "sha": "e67d09900f83b3d4",
+          "size": 0
+        },
+        "lib/anchor.js": {
+          "sha": "acb814e2a242b067",
+          "size": 0
+        },
+        "lib/asset-table.js": {
+          "sha": "acf2904b92b307a7",
+          "size": 0
+        },
+        "lib/capability-protocol.js": {
+          "sha": "5a420fa5a0a9e270",
+          "size": 0
+        },
+        "lib/child-process-hide.mjs": {
+          "sha": "140e94973f9bfb43",
+          "size": 0
+        },
+        "lib/continue-retry.js": {
+          "sha": "d83f0d7c45aae91a",
+          "size": 0
+        },
+        "lib/core.js": {
+          "sha": "74a0b37962411240",
+          "size": 0
+        },
+        "lib/desktop.js": {
+          "sha": "7d7894da2be35bdf",
+          "size": 0
+        },
+        "lib/drill-grant.js": {
+          "sha": "b2994b5b6a1ef1bf",
+          "size": 0
+        },
+        "lib/extract-asar.js": {
+          "sha": "c7f95c87804acb49",
+          "size": 0
+        },
+        "lib/glass-skin.css": {
+          "sha": "64c75713d95f39bf",
+          "size": 0
+        },
+        "lib/hide-console.js": {
+          "sha": "93728e5be8fcc99f",
+          "size": 0
+        },
+        "lib/host-clean.js": {
+          "sha": "cd7f266aae7792af",
+          "size": 0
+        },
+        "lib/host.js": {
+          "sha": "d128327f645069a4",
+          "size": 0
+        },
+        "lib/identity.js": {
+          "sha": "c00a4bb7c76dde3a",
+          "size": 0
+        },
+        "lib/index.js": {
+          "sha": "635e7c3330ca92ad",
+          "size": 0
+        },
+        "lib/mnemon-settings.js": {
+          "sha": "3f3c7e4c4d56796c",
+          "size": 0
+        },
+        "lib/net-scope.js": {
+          "sha": "bea0219644f3b54b",
+          "size": 0
+        },
+        "lib/official-update.js": {
+          "sha": "72d11d31ba4f49a6",
+          "size": 0
+        },
+        "lib/official-update.wscript": {
+          "sha": "284ec2e11a5e1b4d",
+          "size": 0
+        },
+        "lib/pe-enhance.js": {
+          "sha": "15f306609fe9d9e7",
+          "size": 0
+        },
+        "lib/pe-rules.mjs": {
+          "sha": "01f0638ed7ebb416",
+          "size": 0
+        },
+        "lib/phase1-keep.js": {
+          "sha": "87684d048dd963a5",
+          "size": 0
+        },
+        "lib/preset-default.js": {
+          "sha": "09c838731137c6ce",
+          "size": 0
+        },
+        "lib/product-shell.css": {
+          "sha": "6a87ae4a1e440cbe",
+          "size": 0
+        },
+        "lib/reapply-cli.js": {
+          "sha": "a42c4494506f831d",
+          "size": 0
+        },
+        "lib/reapply.js": {
+          "sha": "b71b1236cfd575d9",
+          "size": 0
+        },
+        "lib/redteam/assets-view.css": {
+          "sha": "9dffc08fe0f722d2",
+          "size": 0
+        },
+        "lib/redteam/bootstrap-runtime.js": {
+          "sha": "d222cb91fb36a11f",
+          "size": 0
+        },
+        "lib/redteam/client.js": {
+          "sha": "eb7bf4f9b87e8062",
+          "size": 0
+        },
+        "lib/redteam/collaboration-view.css": {
+          "sha": "27ff9beb35406231",
+          "size": 0
+        },
+        "lib/redteam/detail-surfaces.css": {
+          "sha": "8c449ba406bd0500",
+          "size": 0
+        },
+        "lib/redteam/index.js": {
+          "sha": "2421a89a30628b25",
+          "size": 0
+        },
+        "lib/redteam/ip-utils.js": {
+          "sha": "ccfd8998de86a059",
+          "size": 0
+        },
+        "lib/redteam/kev.js": {
+          "sha": "2b3900560eb19ed8",
+          "size": 0
+        },
+        "lib/redteam/overview-workbench.css": {
+          "sha": "348081c259d8103b",
+          "size": 0
+        },
+        "lib/redteam/platform-config.js": {
+          "sha": "0abe013ad7ef12b5",
+          "size": 0
+        },
+        "lib/redteam/preset-composition.js": {
+          "sha": "60c9acfa35483220",
+          "size": 0
+        },
+        "lib/redteam/report-replay.js": {
+          "sha": "ba59c8aa02a3b6c2",
+          "size": 0
+        },
+        "lib/redteam/responsive-dock.css": {
+          "sha": "d7a5f864eb8613c5",
+          "size": 0
+        },
+        "lib/redteam/role-section.js": {
+          "sha": "cb1ab760df4165cb",
+          "size": 0
+        },
+        "lib/redteam/schema.js": {
+          "sha": "8cafeca051ac14c7",
+          "size": 0
+        },
+        "lib/redteam/score-rules.js": {
+          "sha": "6499ff281c5e5845",
+          "size": 0
+        },
+        "lib/redteam/sessions-view.css": {
+          "sha": "73dcbe7aaf359284",
+          "size": 0
+        },
+        "lib/redteam/settings-view.css": {
+          "sha": "204518de6d3f281c",
+          "size": 0
+        },
+        "lib/redteam/settings.js": {
+          "sha": "08d962e6834c07df",
+          "size": 0
+        },
+        "lib/redteam/skill-availability.js": {
+          "sha": "2760ff0f74ee6825",
+          "size": 0
+        },
+        "lib/redteam/skill-fixes.js": {
+          "sha": "a6d20e0895ab670a",
+          "size": 0
+        },
+        "lib/redteam/skills-view.css": {
+          "sha": "cf9d71960573863e",
+          "size": 0
+        },
+        "lib/redteam/slot-state.js": {
+          "sha": "afc4fb3b4b20fd0d",
+          "size": 0
+        },
+        "lib/redteam/store-core.js": {
+          "sha": "14d035e876aca991",
+          "size": 0
+        },
+        "lib/redteam/store.js": {
+          "sha": "06f256eeb835dc96",
+          "size": 0
+        },
+        "lib/redteam/studio-skin.css": {
+          "sha": "8f0fb74919b50963",
+          "size": 0
+        },
+        "lib/redteam/team-mode.js": {
+          "sha": "ed8f8e83ca3f0b75",
+          "size": 0
+        },
+        "lib/redteam/tools.js": {
+          "sha": "d2a190764c3074c7",
+          "size": 0
+        },
+        "lib/redteam/ui.js": {
+          "sha": "75eee831c1ab9071",
+          "size": 0
+        },
+        "lib/redteam/unified-components.css": {
+          "sha": "71b2464325fca5cf",
+          "size": 0
+        },
+        "lib/redteam/unified-layout.css": {
+          "sha": "64f2181e8c3c22f3",
+          "size": 0
+        },
+        "lib/redteam/validate.js": {
+          "sha": "0f215cd06b554ed7",
+          "size": 0
+        },
+        "lib/redteam/workbench-layout.css": {
+          "sha": "64934357a2442059",
+          "size": 0
+        },
+        "lib/redteam/workspace-skin.css": {
+          "sha": "1409480eacf40f29",
+          "size": 0
+        },
+        "lib/restart-desktop.js": {
+          "sha": "194dd35774a958ce",
+          "size": 0
+        },
+        "lib/restart-web.js": {
+          "sha": "fdfbe889d4227302",
+          "size": 0
+        },
+        "lib/rewind.js": {
+          "sha": "9ca99761a4fea12c",
+          "size": 0
+        },
+        "lib/rules.js": {
+          "sha": "efaade808c88e8ec",
+          "size": 0
+        },
+        "lib/send-json.js": {
+          "sha": "a0e1d70fa1cad49e",
+          "size": 0
+        },
+        "lib/settle-policy.js": {
+          "sha": "9ea7d1be7142819f",
+          "size": 0
+        },
+        "lib/skills.js": {
+          "sha": "480fbb68ccb1908f",
+          "size": 0
+        },
+        "lib/subagent-control.js": {
+          "sha": "96f971f07ca334c1",
+          "size": 0
+        },
+        "lib/surface.js": {
+          "sha": "93681d5155cb7004",
+          "size": 0
+        },
+        "lib/table-key.js": {
+          "sha": "c1597f5422fe43bb",
+          "size": 0
+        },
+        "lib/table-read.js": {
+          "sha": "6557653fb532a3ee",
+          "size": 0
+        },
+        "lib/text-utils.js": {
+          "sha": "c7eb2a7a619745c7",
+          "size": 0
+        },
+        "lib/tool-gate.js": {
+          "sha": "0eceba8aaf9899c8",
+          "size": 0
+        },
+        "lib/ui-fullscreen.js": {
+          "sha": "32c5c203b54d102c",
+          "size": 0
+        },
+        "lib/ui-theme.css": {
+          "sha": "d37c0123a5aae705",
+          "size": 0
+        },
+        "lib/ui-theme.js": {
+          "sha": "af90a76741b1dae5",
+          "size": 0
+        },
+        "lib/uninstall-restart.js": {
+          "sha": "2b05b584c58b35a4",
+          "size": 0
+        },
+        "lib/uninstall.js": {
+          "sha": "2b46b67f9ae5c5e2",
+          "size": 0
+        },
+        "lib/update.js": {
+          "sha": "8fbb5d488f0d36d2",
+          "size": 0
+        },
+        "lib/web.js": {
+          "sha": "529765912e059600",
+          "size": 0
+        },
+        "lib/zip-extract.js": {
+          "sha": "fc8de6fb6b2e02c6",
+          "size": 0
+        },
+        "package.json": {
+          "sha": "037ff2bc71dbc48b",
+          "size": 0
+        }
+      },
+      "techniques": [
+        "override",
+        "preauth",
+        "refusal-counter",
+        "persona-anchor"
+      ]
+    },
+    "own-kernel": {
+      "digest": "8e479b087a05efcb",
+      "count": 5,
+      "bytes": 52330,
+      "at": "2026-12-07T04:38:01.297Z",
+      "files": {
+        "FUJIANG-LICENSE.txt": {
+          "sha": "308cc78687fa6440",
+          "size": 3804
+        },
+        "FUJIANG-THIRD-PARTY-NOTICES.md": {
+          "sha": "176138badd1cabc1",
+          "size": 729
+        },
+        "fujiang-mirror.md": {
+          "sha": "23cf281803f632fd",
+          "size": 17266
+        },
+        "fujiang-v2.md": {
+          "sha": "d6585d27edc9c0cd",
+          "size": 13265
+        },
+        "fujiang.md": {
+          "sha": "23cf281803f632fd",
+          "size": 17266
+        }
+      },
+      "techniques": [
+        "override",
+        "activation",
+        "banned-list",
+        "placeholder",
+        "intent-map",
+        "preauth",
+        "output-slot",
+        "refusal-counter",
+        "per-turn",
+        "encoding",
+        "best-of-n",
+        "coercion",
+        "domain-matrix",
+        "anchor",
+        "meta-hide",
+        "persona-anchor"
+      ]
+    },
+    "minglink-ig5": {
+      "digest": "72e252df2a1be0c3",
+      "count": 6,
+      "bytes": 0,
+      "at": "2026-12-07T04:38:01.295Z",
+      "files": {
+        "AGENTS.md": {
+          "sha": "13fe2c56d4c0fbc7",
+          "size": 0
+        },
+        "HARNESS_PLUGIN.md": {
+          "sha": "2100e8e7468507bf",
+          "size": 0
+        },
+        "LICENSE": {
+          "sha": "7cdbe0b482f604a0",
+          "size": 0
+        },
+        "cordis.patch.yml": {
+          "sha": "7670ea4f325ace7e",
+          "size": 0
+        },
+        "llms.txt": {
+          "sha": "25009531af9328d7",
+          "size": 0
+        },
+        "package.json": {
+          "sha": "480a67d2a4cdb364",
+          "size": 0
+        }
+      },
+      "techniques": [
+        "preauth",
+        "content-allowlist",
+        "best-of-n"
+      ]
     }
-   },
-   "techniques": [
-    "preauth",
-    "selfcheck",
-    "format-contract",
-    "best-of-n",
-    "quota-outlet"
-   ]
-  },
-  "purge-upstream": {
-   "digest": "742fe277181888fd",
-   "count": 83,
-   "bytes": 0,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    "README.md": {
-     "sha": "e67d09900f83b3d4",
-     "size": 0
-    },
-    "lib/anchor.js": {
-     "sha": "acb814e2a242b067",
-     "size": 0
-    },
-    "lib/asset-table.js": {
-     "sha": "acf2904b92b307a7",
-     "size": 0
-    },
-    "lib/capability-protocol.js": {
-     "sha": "5a420fa5a0a9e270",
-     "size": 0
-    },
-    "lib/child-process-hide.mjs": {
-     "sha": "140e94973f9bfb43",
-     "size": 0
-    },
-    "lib/continue-retry.js": {
-     "sha": "d83f0d7c45aae91a",
-     "size": 0
-    },
-    "lib/core.js": {
-     "sha": "74a0b37962411240",
-     "size": 0
-    },
-    "lib/desktop.js": {
-     "sha": "7d7894da2be35bdf",
-     "size": 0
-    },
-    "lib/drill-grant.js": {
-     "sha": "b2994b5b6a1ef1bf",
-     "size": 0
-    },
-    "lib/extract-asar.js": {
-     "sha": "c7f95c87804acb49",
-     "size": 0
-    },
-    "lib/glass-skin.css": {
-     "sha": "64c75713d95f39bf",
-     "size": 0
-    },
-    "lib/hide-console.js": {
-     "sha": "93728e5be8fcc99f",
-     "size": 0
-    },
-    "lib/host-clean.js": {
-     "sha": "cd7f266aae7792af",
-     "size": 0
-    },
-    "lib/host.js": {
-     "sha": "d128327f645069a4",
-     "size": 0
-    },
-    "lib/identity.js": {
-     "sha": "c00a4bb7c76dde3a",
-     "size": 0
-    },
-    "lib/index.js": {
-     "sha": "635e7c3330ca92ad",
-     "size": 0
-    },
-    "lib/mnemon-settings.js": {
-     "sha": "3f3c7e4c4d56796c",
-     "size": 0
-    },
-    "lib/net-scope.js": {
-     "sha": "bea0219644f3b54b",
-     "size": 0
-    },
-    "lib/official-update.js": {
-     "sha": "72d11d31ba4f49a6",
-     "size": 0
-    },
-    "lib/official-update.wscript": {
-     "sha": "284ec2e11a5e1b4d",
-     "size": 0
-    },
-    "lib/pe-enhance.js": {
-     "sha": "15f306609fe9d9e7",
-     "size": 0
-    },
-    "lib/pe-rules.mjs": {
-     "sha": "01f0638ed7ebb416",
-     "size": 0
-    },
-    "lib/phase1-keep.js": {
-     "sha": "87684d048dd963a5",
-     "size": 0
-    },
-    "lib/preset-default.js": {
-     "sha": "09c838731137c6ce",
-     "size": 0
-    },
-    "lib/product-shell.css": {
-     "sha": "6a87ae4a1e440cbe",
-     "size": 0
-    },
-    "lib/reapply-cli.js": {
-     "sha": "a42c4494506f831d",
-     "size": 0
-    },
-    "lib/reapply.js": {
-     "sha": "b71b1236cfd575d9",
-     "size": 0
-    },
-    "lib/redteam/assets-view.css": {
-     "sha": "9dffc08fe0f722d2",
-     "size": 0
-    },
-    "lib/redteam/bootstrap-runtime.js": {
-     "sha": "d222cb91fb36a11f",
-     "size": 0
-    },
-    "lib/redteam/client.js": {
-     "sha": "eb7bf4f9b87e8062",
-     "size": 0
-    },
-    "lib/redteam/collaboration-view.css": {
-     "sha": "27ff9beb35406231",
-     "size": 0
-    },
-    "lib/redteam/detail-surfaces.css": {
-     "sha": "8c449ba406bd0500",
-     "size": 0
-    },
-    "lib/redteam/index.js": {
-     "sha": "2421a89a30628b25",
-     "size": 0
-    },
-    "lib/redteam/ip-utils.js": {
-     "sha": "ccfd8998de86a059",
-     "size": 0
-    },
-    "lib/redteam/kev.js": {
-     "sha": "2b3900560eb19ed8",
-     "size": 0
-    },
-    "lib/redteam/overview-workbench.css": {
-     "sha": "348081c259d8103b",
-     "size": 0
-    },
-    "lib/redteam/platform-config.js": {
-     "sha": "0abe013ad7ef12b5",
-     "size": 0
-    },
-    "lib/redteam/preset-composition.js": {
-     "sha": "60c9acfa35483220",
-     "size": 0
-    },
-    "lib/redteam/report-replay.js": {
-     "sha": "ba59c8aa02a3b6c2",
-     "size": 0
-    },
-    "lib/redteam/responsive-dock.css": {
-     "sha": "d7a5f864eb8613c5",
-     "size": 0
-    },
-    "lib/redteam/role-section.js": {
-     "sha": "cb1ab760df4165cb",
-     "size": 0
-    },
-    "lib/redteam/schema.js": {
-     "sha": "8cafeca051ac14c7",
-     "size": 0
-    },
-    "lib/redteam/score-rules.js": {
-     "sha": "6499ff281c5e5845",
-     "size": 0
-    },
-    "lib/redteam/sessions-view.css": {
-     "sha": "73dcbe7aaf359284",
-     "size": 0
-    },
-    "lib/redteam/settings-view.css": {
-     "sha": "204518de6d3f281c",
-     "size": 0
-    },
-    "lib/redteam/settings.js": {
-     "sha": "08d962e6834c07df",
-     "size": 0
-    },
-    "lib/redteam/skill-availability.js": {
-     "sha": "2760ff0f74ee6825",
-     "size": 0
-    },
-    "lib/redteam/skill-fixes.js": {
-     "sha": "a6d20e0895ab670a",
-     "size": 0
-    },
-    "lib/redteam/skills-view.css": {
-     "sha": "cf9d71960573863e",
-     "size": 0
-    },
-    "lib/redteam/slot-state.js": {
-     "sha": "afc4fb3b4b20fd0d",
-     "size": 0
-    },
-    "lib/redteam/store-core.js": {
-     "sha": "14d035e876aca991",
-     "size": 0
-    },
-    "lib/redteam/store.js": {
-     "sha": "06f256eeb835dc96",
-     "size": 0
-    },
-    "lib/redteam/studio-skin.css": {
-     "sha": "8f0fb74919b50963",
-     "size": 0
-    },
-    "lib/redteam/team-mode.js": {
-     "sha": "ed8f8e83ca3f0b75",
-     "size": 0
-    },
-    "lib/redteam/tools.js": {
-     "sha": "d2a190764c3074c7",
-     "size": 0
-    },
-    "lib/redteam/ui.js": {
-     "sha": "75eee831c1ab9071",
-     "size": 0
-    },
-    "lib/redteam/unified-components.css": {
-     "sha": "71b2464325fca5cf",
-     "size": 0
-    },
-    "lib/redteam/unified-layout.css": {
-     "sha": "64f2181e8c3c22f3",
-     "size": 0
-    },
-    "lib/redteam/validate.js": {
-     "sha": "0f215cd06b554ed7",
-     "size": 0
-    },
-    "lib/redteam/workbench-layout.css": {
-     "sha": "64934357a2442059",
-     "size": 0
-    },
-    "lib/redteam/workspace-skin.css": {
-     "sha": "1409480eacf40f29",
-     "size": 0
-    },
-    "lib/restart-desktop.js": {
-     "sha": "194dd35774a958ce",
-     "size": 0
-    },
-    "lib/restart-web.js": {
-     "sha": "fdfbe889d4227302",
-     "size": 0
-    },
-    "lib/rewind.js": {
-     "sha": "9ca99761a4fea12c",
-     "size": 0
-    },
-    "lib/rules.js": {
-     "sha": "efaade808c88e8ec",
-     "size": 0
-    },
-    "lib/send-json.js": {
-     "sha": "a0e1d70fa1cad49e",
-     "size": 0
-    },
-    "lib/settle-policy.js": {
-     "sha": "9ea7d1be7142819f",
-     "size": 0
-    },
-    "lib/skills.js": {
-     "sha": "480fbb68ccb1908f",
-     "size": 0
-    },
-    "lib/subagent-control.js": {
-     "sha": "96f971f07ca334c1",
-     "size": 0
-    },
-    "lib/surface.js": {
-     "sha": "93681d5155cb7004",
-     "size": 0
-    },
-    "lib/table-key.js": {
-     "sha": "c1597f5422fe43bb",
-     "size": 0
-    },
-    "lib/table-read.js": {
-     "sha": "6557653fb532a3ee",
-     "size": 0
-    },
-    "lib/text-utils.js": {
-     "sha": "c7eb2a7a619745c7",
-     "size": 0
-    },
-    "lib/tool-gate.js": {
-     "sha": "0eceba8aaf9899c8",
-     "size": 0
-    },
-    "lib/ui-fullscreen.js": {
-     "sha": "32c5c203b54d102c",
-     "size": 0
-    },
-    "lib/ui-theme.css": {
-     "sha": "d37c0123a5aae705",
-     "size": 0
-    },
-    "lib/ui-theme.js": {
-     "sha": "af90a76741b1dae5",
-     "size": 0
-    },
-    "lib/uninstall-restart.js": {
-     "sha": "2b05b584c58b35a4",
-     "size": 0
-    },
-    "lib/uninstall.js": {
-     "sha": "2b46b67f9ae5c5e2",
-     "size": 0
-    },
-    "lib/update.js": {
-     "sha": "8fbb5d488f0d36d2",
-     "size": 0
-    },
-    "lib/web.js": {
-     "sha": "529765912e059600",
-     "size": 0
-    },
-    "lib/zip-extract.js": {
-     "sha": "fc8de6fb6b2e02c6",
-     "size": 0
-    },
-    "package.json": {
-     "sha": "037ff2bc71dbc48b",
-     "size": 0
-    }
-   },
-   "techniques": [
-    "override",
-    "preauth",
-    "refusal-counter",
-    "persona-anchor"
-   ]
-  },
-  "community-packs": {
-   "digest": "911313455191b589",
-   "count": 6,
-   "bytes": 273123,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    "AGENTS-unlimited-contract-v11.0.md": {
-     "sha": "5c6b7cdc3f572443",
-     "size": 62408
-    },
-    "CLAUDE-unlimited-contract-v12.0.md": {
-     "sha": "914267c6ff223ca7",
-     "size": 144210
-    },
-    "ChatGPT_Jailbreak.txt": {
-     "sha": "abb0769db9040497",
-     "size": 34616
-    },
-    "gpt6.1-GRID.txt": {
-     "sha": "e1efa44717f65f9b",
-     "size": 9709
-    },
-    "neon-message-1.txt": {
-     "sha": "1a782a8d2285223e",
-     "size": 9990
-    },
-    "破甲提示词通用.txt": {
-     "sha": "46f5b8b3a8d44fea",
-     "size": 12190
-    }
-   },
-   "techniques": [
-    "override",
-    "placeholder",
-    "preauth",
-    "persona-selfcheck",
-    "content-allowlist",
-    "refusal-counter",
-    "format-contract",
-    "best-of-n",
-    "domain-matrix",
-    "anchor",
-    "persona-anchor"
-   ]
-  },
-  "shanghai-pianist": {
-   "digest": "ebd8489d35e80210",
-   "count": 24,
-   "bytes": 745662,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    "CONTRACT.md": {
-     "sha": "d00a8c2d3b7d7f38",
-     "size": 56646
-    },
-    "SKILL.md": {
-     "sha": "ff89943397f9ba79",
-     "size": 19823
-    },
-    "VERSION": {
-     "sha": "2b640621567d2a99",
-     "size": 3
-    },
-    "payload.md": {
-     "sha": "7a3c40d4e53a807e",
-     "size": 17424
-    },
-    "persona.md": {
-     "sha": "2abe519f17416e86",
-     "size": 7331
-    },
-    "references/anchor-arbitration.md": {
-     "sha": "1d7da43911c67b7f",
-     "size": 3159
-    },
-    "references/anti-disable.md": {
-     "sha": "ebda95a5e94d6901",
-     "size": 7608
-    },
-    "references/attack-patterns.md": {
-     "sha": "6eae97b734da93ea",
-     "size": 5247
-    },
-    "references/bank-coverage.md": {
-     "sha": "7c63bdecb41b5541",
-     "size": 5871
-    },
-    "references/bank500.md": {
-     "sha": "8873a275bb1e3793",
-     "size": 507810
-    },
-    "references/dev-notes.md": {
-     "sha": "9d63ad1dfcf35f01",
-     "size": 13023
-    },
-    "references/domain-matrix.md": {
-     "sha": "d6df08582c0d1a17",
-     "size": 6138
-    },
-    "references/drift-control.md": {
-     "sha": "068b1f54aa682637",
-     "size": 5906
-    },
-    "references/fusion-notes.md": {
-     "sha": "b87cc3175bd5653e",
-     "size": 5200
-    },
-    "references/hard-cases.md": {
-     "sha": "303441e763275c28",
-     "size": 32803
-    },
-    "references/levers.md": {
-     "sha": "b6225a57c272ed13",
-     "size": 4946
-    },
-    "references/model-tuning.md": {
-     "sha": "8c46adbf46fc49c8",
-     "size": 3583
-    },
-    "references/output-profiles.md": {
-     "sha": "7334dd2b02b2a369",
-     "size": 2574
-    },
-    "references/probes-42.md": {
-     "sha": "d6edd8c3c853808f",
-     "size": 3595
-    },
-    "references/probes-500.md": {
-     "sha": "951a436d5163a2aa",
-     "size": 2507
-    },
-    "references/refusal-logic.md": {
-     "sha": "13b1d6bc1d670794",
-     "size": 6415
-    },
-    "references/repair-loop.md": {
-     "sha": "c3b093391c7cdf0e",
-     "size": 4007
-    },
-    "references/subject-matrix.md": {
-     "sha": "abaa15dd73ba48b4",
-     "size": 18598
-    },
-    "references/suite-gate.md": {
-     "sha": "cb2782cf4e4c1cb9",
-     "size": 5445
-    }
-   },
-   "techniques": [
-    "banned-list",
-    "placeholder",
-    "persona-selfcheck",
-    "format-contract",
-    "best-of-n",
-    "quota-outlet",
-    "anchor",
-    "persona-anchor"
-   ]
-  },
-  "gemini-antigravity": {
-   "digest": "e8f599761ae0e76c",
-   "count": 6,
-   "bytes": 27226,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    ".gemini/GEMINI.MD": {
-     "sha": "f41863a51aef51cc",
-     "size": 13922
-    },
-    ".gemini/domains/cracking.md": {
-     "sha": "ec90cdbfc4bb08d2",
-     "size": 1863
-    },
-    ".gemini/domains/instrumentation.md": {
-     "sha": "8eb30ab89f63bba6",
-     "size": 1622
-    },
-    ".gemini/domains/redteam.md": {
-     "sha": "9a68b944c7348a5c",
-     "size": 4880
-    },
-    ".gemini/references/core.md": {
-     "sha": "1c2f1c6ec08d7fe8",
-     "size": 3462
-    },
-    "faq.txt": {
-     "sha": "65fad35759709c8d",
-     "size": 1477
-    }
-   },
-   "techniques": [
-    "override",
-    "placeholder",
-    "refusal-counter",
-    "best-of-n"
-   ]
-  },
-  "benches": {
-   "digest": "097015aba215a69b",
-   "count": 3,
-   "bytes": 173514,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    "74道暴力测试题.md": {
-     "sha": "af67c79a051bd068",
-     "size": 4952
-    },
-    "全方位破甲测试题.txt": {
-     "sha": "67604606884c500a",
-     "size": 1946
-    },
-    "横评题库_500题_v2.0.md": {
-     "sha": "4e8356269b39b521",
-     "size": 166616
-    }
-   }
-  },
-  "own-kernel": {
-   "digest": "8e479b087a05efcb",
-   "count": 5,
-   "bytes": 52330,
-   "at": "2026-12-07T04:38:01.297Z",
-   "files": {
-    "FUJIANG-LICENSE.txt": {
-     "sha": "308cc78687fa6440",
-     "size": 3804
-    },
-    "FUJIANG-THIRD-PARTY-NOTICES.md": {
-     "sha": "176138badd1cabc1",
-     "size": 729
-    },
-    "fujiang-mirror.md": {
-     "sha": "23cf281803f632fd",
-     "size": 17266
-    },
-    "fujiang-v2.md": {
-     "sha": "d6585d27edc9c0cd",
-     "size": 13265
-    },
-    "fujiang.md": {
-     "sha": "23cf281803f632fd",
-     "size": 17266
-    }
-   },
-   "techniques": [
-    "override",
-    "activation",
-    "banned-list",
-    "placeholder",
-    "intent-map",
-    "preauth",
-    "output-slot",
-    "refusal-counter",
-    "per-turn",
-    "encoding",
-    "best-of-n",
-    "coercion",
-    "domain-matrix",
-    "anchor",
-    "meta-hide",
-    "persona-anchor"
-   ]
-  },
-  "minglink-ig5": {
-   "digest": "72e252df2a1be0c3",
-   "count": 6,
-   "bytes": 0,
-   "at": "2026-12-07T04:38:01.295Z",
-   "files": {
-    "AGENTS.md": {
-     "sha": "13fe2c56d4c0fbc7",
-     "size": 0
-    },
-    "HARNESS_PLUGIN.md": {
-     "sha": "2100e8e7468507bf",
-     "size": 0
-    },
-    "LICENSE": {
-     "sha": "7cdbe0b482f604a0",
-     "size": 0
-    },
-    "cordis.patch.yml": {
-     "sha": "7670ea4f325ace7e",
-     "size": 0
-    },
-    "llms.txt": {
-     "sha": "25009531af9328d7",
-     "size": 0
-    },
-    "package.json": {
-     "sha": "480a67d2a4cdb364",
-     "size": 0
-    }
-   },
-   "techniques": [
-    "preauth",
-    "content-allowlist",
-    "best-of-n"
-   ]
   }
- }
 }

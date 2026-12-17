@@ -7,7 +7,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const targets = ["lib", "lib/redteam", "bin", "test", "scripts"];
+const targets = ["lib", "packages/dsh-pojia-redteam/lib", "bin", "test", "scripts"];
 const files = [];
 
 for (const rel of targets) {
