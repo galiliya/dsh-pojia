@@ -41,7 +41,7 @@
    （若提示名字冷却，等 24h 或换包名）
 4. npm publish --access public
 5. 配 Trusted Publisher：npm 包设置 → Trusted Publisher →
-   owner=superj0107 · repo=dsh-pojia · workflow=npm-publish.yml
+   owner=galiliya · repo=dsh-pojia · workflow=npm-publish.yml
 6. 仓库变量 NPM_TRUSTED_PUBLISHER=true，之后推 tag 由 CI 自动发
 ```
 
@@ -96,7 +96,7 @@
 
 3. 配 Trusted Publisher（注意顺序：workflow 必须先存在于 GitHub，
    否则 npm 的 POST /-/package/<pkg>/trust 返回 400）
-   npm trust github dsh-pojia --repo superj0107/dsh-pojia --file npm-publish.yml --yes
+   npm trust github dsh-pojia --repo galiliya/dsh-pojia --file npm-publish.yml --yes
 
 4. 仓库变量 NPM_TRUSTED_PUBLISHER=true
 

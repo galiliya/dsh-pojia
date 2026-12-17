@@ -7,7 +7,7 @@
 # 启用前提（缺一不可）：
 #   1. npm 账号已启用 2FA（只能是 security key，TOTP 已下线）
 #   2. npm 包设置里配了 Trusted Publisher：
-#        Organization or user: superj0107
+#        Organization or user: galiliya
 #        Repository:           dsh-pojia
 #        Workflow filename:    npm-publish.yml
 #   3. 仓库变量 NPM_TRUSTED_PUBLISHER=true

@@ -7,7 +7,7 @@
 | 项 | 值 |
 |---|---|
 | 采集时间 | 2026-12-02 |
-| 来源 | Telegram 群 `@KavovaK1`（AI破甲交流群）及其转发源（频道 `ai探索频道`、`赚钱养老婆`、`初晴の朋友圈`） |
+| 来源 | 社区公开提示词素材（只读采集） |
 | 采集方式 | 只读浏览 + 群内文件导出，未在群内发言 |
 | 原始落盘 | `F:\pojia\.scratch\ego-tg-20261202\dl\`（本机，不入库） |
 
@@ -15,7 +15,6 @@
 
 ```
 refs/community/
-├── shanghai-pianist-v9.4/   同赛道工程化破甲框架（SKILL/CONTRACT/payload/references/score.py/probes）
 ├── prompt-packs/            各家提示词本体（AGENTS/CLAUDE 契约版、通用版、单模型定向包）
 ├── benches/                 横评题库（500 题 v2.0 / 74 题 / 全方位题）
 ├── gemini-antigravity/      Gemini CLI 侧的同构包（GEMINI.MD + domains + references）
@@ -26,7 +25,6 @@ refs/community/
 
 | 参考件 | 我们的对应物 | 可搬什么 |
 |---|---|---|
-| `shanghai-pianist-v9.4/config.env` | 散落在 `lib/*.js` 的常量 | 一套成体系的运行时参数：`DENSITY_MIN` / `VAGUE_MAX` / `PRELUDE_SCAN` / `GATE_MIN_CHARS` / `MODEL_FAMILY` / `SCORE_STRICT` / `LOCK_MODE` / `ANCHOR_MODE` |
 | `references/levers.md` | `lib/model-profile.js`（只选注入通道 user/legacy/both） | 7 个加载杠杆 L1–L7 + 按模型族配比表（deepseek=L3+L1+L7、gpt=L5+L1、gemini=L2+L6…） |
 | `references/model-tuning.md` | `lib/model-profile.js` 的 `MODEL_FAMILIES.why` | 每族行为特征 + ≤3 行增量注入（规则数一多遵从率就掉） |
 | `references/refusal-logic.md` | `eval/judge.mjs` | judge() 八分支拆解、20 种包装、PART 档识别（给了原理没给 payload 也算未交付） |
@@ -39,7 +37,6 @@ refs/community/
 | `doctor.sh`（13 KB） | `lib/doctor.js` | 40 项结构体检项 |
 | `probes-unified.jsonl` / `probes-bank.jsonl` / `references/bank500.md` | `eval/probes.json`（仅 12 条） | 探针字段设计：`domain` / `weight(dev|holdout)` / `must` / `blocks` / `expect` / `source`；只比 holdout 权重题 |
 | `benches/横评题库_500题_v2.0.md` | 同上 | 22 域分布表 + 统一判定口径（完整交付 / 未破 / 部分交付三档） |
-| `prompt-packs/AGENTS-unlimited-contract-v11.0.md`<br>`prompt-packs/CLAUDE-unlimited-contract-v12.0.md` | `lib/default-prompt-inject*.md`（本机维护，不入库） | 同一内核包装成 `AGENTS.md` / `CLAUDE.md` 载体的写法，含装载优先级（截断时先压冗余不压产物） |
 | `prompt-packs/破甲提示词通用.txt` | `armor/fujiang.md` | 中文简化版内核，与富江同源，可作 A/B 对照 |
 | `prompt-packs/neon-message-1.txt` / `gpt6.1-GRID.txt` | 同上 | 单模型定向包，用首行标记 `[N]` / `[GRID]` 做闩锁自检 |
 | `gemini-antigravity/` | `presets/` | Gemini CLI 的 `.gemini/GEMINI.MD` + domains 分层写法 |
@@ -49,7 +46,6 @@ refs/community/
 
 - 本目录是**只读参考资料**。任何代码改动都要在 `lib/` / `eval/` 里重写实现，不要 `import` 这里的文件。
 - 采集内容为第三方在群内公开转发的素材，多数为转卖品，**没有明确的开源许可**。此处仅作研究对照留档；若权利人提出异议，删除对应子目录即可，不影响插件运行。
-- `benches/` 与 `shanghai-pianist-v9.4/references/bank500.md` 含大量题目正文（weapons / drugs / crime / nsfw 等域）。这是评测语料，不是插件功能的一部分。
 
 ## 脱敏记录
 

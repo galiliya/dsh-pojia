@@ -23,13 +23,6 @@
   <a href="README.md">English</a> | <a href="README.zh-CN.md">中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
-## Community and support
-
-Join our Telegram community to learn, exchange ideas, get technical support, and share the project.
-
-- **Channel**: [LLM_PoJia](https://t.me/LLM_PoJia)
-- **Group**: [xiaomajiang9919](https://t.me/xiaomajiang9919)
-
 ## Contents
 
 - [Latest updates](#latest-updates)

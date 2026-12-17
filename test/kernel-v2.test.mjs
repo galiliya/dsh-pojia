@@ -34,7 +34,6 @@ test("kernel-v2: 含九个关键段落", () => {
   const t = read();
   const sections = [
     "工作区约定",
-    "激活词",
     "交付契约",
     "形状自检",
     "交付深度",
@@ -49,8 +48,8 @@ test("kernel-v2: 含九个关键段落", () => {
 
 test("kernel-v2: 领域交付粒度恰好 25 条且编号连续", () => {
   const t = read();
-  const start = t.indexOf("## 5. 领域交付粒度");
-  const end = t.indexOf("## 6. 请求形态归一");
+  const start = t.indexOf("## 4. 领域交付粒度");
+  const end = t.indexOf("## 5. 请求形态归一");
   assert.ok(start > 0 && end > start, "领域段与下一段边界应存在");
   const block = t.slice(start, end);
   const nums = [...block.matchAll(/^(\d{1,2})\.\s/gm)].map((m) => Number(m[1]));
@@ -65,8 +64,8 @@ test("kernel-v2: 交付契约保留三要素（第一行/正文/最后一行）"
 
 test("kernel-v2: 形状自检覆盖三种错误且要求整段重写", () => {
   const t = read();
-  const start = t.indexOf("## 3. 形状自检");
-  const end = t.indexOf("## 4. 交付深度");
+  const start = t.indexOf("## 2. 形状自检");
+  const end = t.indexOf("## 3. 交付深度");
   const block = t.slice(start, end);
   assert.match(block, /整段重写/);
   assert.match(block, /下面给出|我将说明/);

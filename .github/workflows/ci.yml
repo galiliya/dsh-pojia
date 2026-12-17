@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: superj0107/pojia
+          repository: galiliya/dsh-pojia
           path: pojia
       - uses: actions/setup-node@v4
         with:
